@@ -12275,3 +12275,216 @@ a:hover {
     border-radius: 22px;
   }
 }
+
+/* ===== Motion ===== */
+
+@keyframes apple-rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes apple-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes apple-glow-drift {
+  0% {
+    transform: translate(-10%, -6%) scale(1);
+  }
+  50% {
+    transform: translate(8%, 4%) scale(1.15);
+  }
+  100% {
+    transform: translate(-10%, -6%) scale(1);
+  }
+}
+
+@keyframes apple-wiggle {
+  0%, 100% {
+    transform: rotate(0) scale(1.06);
+  }
+  25% {
+    transform: rotate(-5deg) scale(1.06);
+  }
+  75% {
+    transform: rotate(5deg) scale(1.06);
+  }
+}
+
+/* Soft drifting glow behind the page */
+body.apple-page::before {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  top: -20vh;
+  left: 10vw;
+  width: 70vw;
+  height: 70vh;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 113, 227, 0.1), rgba(175, 82, 222, 0.06) 45%, transparent 70%);
+  filter: blur(40px);
+  pointer-events: none;
+  animation: apple-glow-drift 22s ease-in-out infinite;
+}
+
+/* Hero entrance */
+.hero-section .eyebrow,
+.hero-section .headline,
+.hero-section .subheadline,
+.hero-section .hero-meta,
+.hero-section .cta-holder,
+.hero-section .apple-device-frame {
+  animation: apple-rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.hero-section .headline { animation-delay: 0.08s; }
+.hero-section .subheadline { animation-delay: 0.16s; }
+.hero-section .hero-meta { animation-delay: 0.24s; }
+.hero-section .cta-holder { animation-delay: 0.32s; }
+.hero-section .apple-device-frame { animation-delay: 0.2s; }
+
+.hero-section .apple-device-frame img {
+  animation: apple-float 7s ease-in-out 1.2s infinite;
+}
+
+/* Scroll reveal (classes added by main.js) */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+  transition-delay: var(--reveal-delay, 0s);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Card hover lift */
+.apple-stat-card,
+.apple-info-card,
+.apple-timeline-card,
+.apple-app-card {
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+}
+
+.apple-stat-card.is-visible:hover,
+.apple-info-card.is-visible:hover,
+.apple-timeline-card.is-visible:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 113, 227, 0.18);
+  box-shadow: 0 22px 54px rgba(15, 23, 42, 0.1);
+}
+
+.apple-app-card.is-visible:hover {
+  transform: translateY(-6px);
+}
+
+.apple-app-card:hover .logo-icon {
+  animation: apple-wiggle 0.5s ease-in-out;
+  transform: scale(1.06);
+}
+
+.logo-icon {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.app-card-link::after {
+  content: "→";
+  display: inline-block;
+  margin-left: 0.35rem;
+  transition: transform 0.3s ease;
+}
+
+.apple-app-card:hover .app-card-link::after {
+  transform: translateX(5px);
+}
+
+/* Device frame tilt (driven by main.js) */
+.apple-device-frame {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+  will-change: transform;
+}
+
+/* Contact links */
+.apple-contact-links a {
+  transition: color 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+.apple-contact-links a:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 113, 227, 0.3);
+}
+
+/* ===== App Store badge ===== */
+
+.app-store-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+}
+
+.app-store-badge img {
+  display: block;
+  height: 48px;
+  width: auto;
+}
+
+.app-store-badge:hover,
+.app-store-badge:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.18);
+}
+
+.app-store-badge:active {
+  transform: scale(0.97);
+}
+
+@media (max-width: 575.98px) {
+  .app-store-badge {
+    margin: 0.25rem auto 0;
+  }
+
+  .app-store-badge img {
+    height: 52px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.apple-page::before,
+  .hero-section .eyebrow,
+  .hero-section .headline,
+  .hero-section .subheadline,
+  .hero-section .hero-meta,
+  .hero-section .cta-holder,
+  .hero-section .apple-device-frame,
+  .hero-section .apple-device-frame img,
+  .apple-app-card:hover .logo-icon {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
