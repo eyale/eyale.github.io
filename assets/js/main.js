@@ -51,7 +51,7 @@ $(document).ready(function() {
                 setTimeout(function () { el.style.removeProperty('--reveal-delay'); }, 1200);
                 countUp(el);
             });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        }, { threshold: 0, rootMargin: '0px 0px -60px 0px' });
         targets.forEach(function (el) { observer.observe(el); });
     }
 
@@ -95,4 +95,68 @@ $(document).ready(function() {
             });
         });
     }
+})();
+
+/* ===== Theme switcher: auto (default) / light / dark ===== */
+(function () {
+    var nav = document.querySelector('.apple-nav');
+    if (!nav) return;
+
+    var root = document.documentElement;
+    var icons = {
+        auto: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>',
+        light: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
+        dark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'
+    };
+    var labels = { auto: 'Auto (system) theme', light: 'Light theme', dark: 'Dark theme' };
+
+    function current() {
+        var t = root.getAttribute('data-theme');
+        return t === 'light' || t === 'dark' ? t : 'auto';
+    }
+
+    var group = document.createElement('div');
+    group.className = 'theme-switch';
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-label', 'Color theme');
+
+    ['auto', 'light', 'dark'].forEach(function (mode) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.dataset.mode = mode;
+        b.title = labels[mode];
+        b.setAttribute('aria-label', labels[mode]);
+        b.innerHTML = icons[mode];
+        b.addEventListener('click', function () { apply(mode); });
+        group.appendChild(b);
+    });
+
+    function sync() {
+        var mode = current();
+        Array.prototype.forEach.call(group.children, function (b) {
+            b.setAttribute('aria-pressed', b.dataset.mode === mode ? 'true' : 'false');
+        });
+    }
+
+    function apply(mode) {
+        if (mode === 'auto') root.removeAttribute('data-theme');
+        else root.setAttribute('data-theme', mode);
+        try {
+            if (mode === 'auto') localStorage.removeItem('theme');
+            else localStorage.setItem('theme', mode);
+        } catch (e) {}
+        sync();
+    }
+
+    var actions = document.createElement('div');
+    actions.className = 'apple-nav-actions';
+    actions.appendChild(group);
+    var cta = nav.querySelector('.apple-nav-cta');
+    if (cta) {
+        nav.insertBefore(actions, cta);
+        actions.appendChild(cta);
+    } else {
+        nav.appendChild(actions);
+    }
+    sync();
 })();

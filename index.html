@@ -7,11 +7,17 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Senior iOS developer portfolio for Anton Honcharov.">
+  <meta name="description" content="Portfolio of Anton Honcharov, a Senior iOS and Full-Stack software engineer from Kyiv.">
   <meta name="author" content="Honcharov Anton">
   <link rel="shortcut icon" href="favicon.ico">
 
   <script defer src="assets/fontawesome/js/all.min.js"></script>
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.setAttribute('data-theme', savedTheme);
+    } catch (e) {}
+  </script>
   <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
 </head>
 
@@ -33,13 +39,14 @@
   <main>
     <section class="hero-section apple-hero">
       <div class="container">
-        <div class="eyebrow">Senior iOS Engineer</div>
+        <div class="eyebrow">Senior iOS &amp; Full-Stack Engineer</div>
         <div class="hero-row">
           <div class="hero-copy">
             <h1 class="headline">Polished Apple apps, built with craft.</h1>
             <p class="subheadline">
-              I’m Anton Honcharov, a mobile engineer focused on SwiftUI, UIKit, Core Image, and product architecture.
-              Over 10+ years in software (5+ focused on iOS), I’ve shipped consumer apps, modernized legacy systems, and built features used by 1.5M+ monthly users.
+              I’m Anton Honcharov, a software engineer focused on SwiftUI, UIKit, Core Image, and product architecture —
+              now a Full-Stack Software Engineer at Auditdata. Over 10+ years in software (5+ focused on iOS), I’ve shipped consumer apps,
+              modernized legacy systems, built features used by 1.5M+ monthly users, and published my own apps on the App Store.
             </p>
             <div class="hero-meta">
               <span>🇺🇦 Kyiv, Ukraine</span>
@@ -90,16 +97,28 @@
           <article class="apple-timeline-card">
             <div class="timeline-heading">
               <div>
+                <p class="timeline-company">Auditdata</p>
+                <h3>Full-Stack Software Engineer</h3>
+              </div>
+              <p class="timeline-period">October 2026 – Present</p>
+            </div>
+            <p class="timeline-summary">Full-stack product engineering, Kyiv (hybrid). Focus on software design and infrastructure.</p>
+          </article>
+
+          <article class="apple-timeline-card">
+            <div class="timeline-heading">
+              <div>
                 <p class="timeline-company">ODDITY (Methodiq)</p>
                 <h3>Senior iOS Developer / Squad Lead</h3>
               </div>
-              <p class="timeline-period">March 2023 – June 2026</p>
+              <p class="timeline-period">April 2023 – June 2026</p>
             </div>
             <p class="timeline-summary">Teledermatology / personal health platform — AI skin analysis, prescription-based treatments, diagnosis and progress tracking (US market).</p>
             <p class="timeline-stack">Swift 6, SwiftUI, UIKit, Clean Architecture, MVVM + Coordinator, Factory DI, Apollo GraphQL, AVFoundation, Core Graphics / Core Image, Firebase / Firestore, Amplitude, Braze</p>
             <ul class="products">
               <li>Built the iOS side of a real-time AI skin-analysis feature that renders results over the captured photo within seconds — on-device quality gating and GPU overlay rendering, with ML analysis served over the network.</li>
               <li>Engineered a quality-gating triage: anomaly scoring, head-pose angle validation, and hair-occlusion detection to reject bad frames before analysis.</li>
+              <li>Segmented the face into zones with tap-to-select via ray-casting.</li>
               <li>Implemented GPU-accelerated lesion rendering (Core Graphics + Core Image, shared CIContext, offscreen rendering) — dozens of color-coded lesions with no frame drops.</li>
               <li>Designed progressive result delivery over Server-Sent Events (~35 DTOs across 5 analysis blocks) merged incrementally on actors.</li>
               <li>Led the My Plans v2 Subscriptions/Cadences feature end-to-end (single PR: 144 commits, 165 files, +10,800 lines).</li>
@@ -182,9 +201,10 @@
                 <p class="timeline-company">EvoPlay</p>
                 <h3>Frontend Engineer</h3>
               </div>
+              <p class="timeline-period">February 2018 – July 2018</p>
             </div>
             <p class="timeline-summary">Frontend engineering on a betting platform product.</p>
-            <p class="timeline-stack">React, JavaScript</p>
+            <p class="timeline-stack">React, Redux, Redux-Saga, TypeScript, GraphQL</p>
           </article>
 
           <article class="apple-timeline-card apple-timeline-card-compact">
@@ -195,8 +215,8 @@
               </div>
             </div>
             <p class="timeline-summary">
-              Phase One, Netvertise, Anotheria, and CyberBionic between 2014 and 2018.
-              Highlights include Objective-C to Swift migrations, CI/CD setup, and frontend performance work.
+              Frontend roles at Phase One: Karma, Netvertise, LITSLINK, and Anotheria between 2015 and 2018, plus CyberBionic —
+              React, Redux, TypeScript, Ember.js, SCSS, and Magento, with a focus on frontend performance.
             </p>
           </article>
         </div>
@@ -210,8 +230,8 @@
             <p class="eyebrow">Skills</p>
             <h2 class="section-heading">A toolkit built for modern Apple experiences.</h2>
             <p class="section-copy">
-              Swift, SwiftUI, UIKit, Combine, Concurrency, AVFoundation, CoreImage, Apollo GraphQL,
-              Firestore, Firebase, React Native, React, Redux, Jenkins, Braze, Crashlytics, Elasticsearch, and S3.
+              Swift 6, SwiftUI, UIKit, Combine, Concurrency, AVFoundation, Core Image, Core Graphics, Apollo GraphQL,
+              Firestore, Firebase, React Native, React, Redux, TypeScript, Node.js, AWS (Lambda, DynamoDB, S3), Braze, and CI/CD.
             </p>
           </article>
           <article class="apple-info-card">
@@ -271,7 +291,7 @@
       <div class="container">
         <div class="apple-contact-card">
           <p class="eyebrow">Contact</p>
-          <h2 class="section-heading">Available for strong product teams and meaningful mobile work.</h2>
+          <h2 class="section-heading">Always happy to talk mobile, product engineering, and side projects.</h2>
           <div class="apple-contact-links">
             <a href="https://github.com/eyale" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://medium.com/@4eyalush" target="_blank" rel="noopener noreferrer">Medium</a>

@@ -12,6 +12,12 @@
   <link rel="shortcut icon" href="../favicon.ico">
 
   <script defer src="../assets/fontawesome/js/all.min.js"></script>
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.setAttribute('data-theme', savedTheme);
+    } catch (e) {}
+  </script>
   <link id="theme-style" rel="stylesheet" href="../assets/css/theme.css">
 </head>
 
@@ -44,7 +50,7 @@
               <a class="btn btn-primary mr-lg-2" href="./privacy-policy-barvynka.html">Privacy Policy</a>
               <a class="btn btn-secondary" href="#support">Support</a>
               <a class="app-store-badge" href="https://apps.apple.com/app/barvynka-studio/id6832203796" target="_blank" rel="noopener noreferrer" aria-label="Download Barvynka Studio on the App Store">
-                <img src="../assets/images/app-store-badge.webp" alt="Download on the App Store" width="160" height="48">
+                <img src="../assets/images/app-store-badge.svg" alt="Download on the App Store" width="144" height="48">
               </a>
             </div>
           </div>

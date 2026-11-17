@@ -626,8 +626,8 @@ a:focus, button:focus, .social-list a:focus {
 /* Ensure secondary buttons match primary sizing and behaviour */
 .btn-secondary {
   background: transparent !important;
-  border: 1px solid rgba(0,0,0,0.08) !important;
-  color: rgba(0,0,0,0.85) !important;
+  border: 1px solid var(--apple-chip-line) !important;
+  color: var(--apple-text) !important;
   padding: 12px 20px !important;
   min-height: 44px !important;
   min-width: 44px !important;
@@ -11675,6 +11675,23 @@ a.theme-link:hover {
   --apple-blue: #0071e3;
   --apple-blue-hover: #0077ed;
   --apple-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+  --apple-shadow-hover: 0 22px 54px rgba(15, 23, 42, 0.12);
+  --apple-accent-fill: #0071e3;
+  --apple-accent-fill-hover: #0077ed;
+  --apple-page-bg:
+    radial-gradient(circle at top, rgba(0, 113, 227, 0.08), transparent 32%),
+    linear-gradient(180deg, #fbfbfd 0%, #f5f5f7 48%, #ffffff 100%);
+  --apple-glass: rgba(255, 255, 255, 0.68);
+  --apple-chip: rgba(255, 255, 255, 0.88);
+  --apple-chip-hover: #ffffff;
+  --apple-chip-line: rgba(17, 24, 39, 0.08);
+  --apple-chip-line-hover: rgba(17, 24, 39, 0.12);
+  --apple-frame-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(242, 244, 247, 0.96));
+  --apple-frame-line: rgba(255, 255, 255, 0.7);
+  --apple-frame-sheen: rgba(255, 255, 255, 0.45);
+  --apple-band: linear-gradient(180deg, rgba(245, 245, 247, 0.35), rgba(255, 255, 255, 0));
+  --apple-content-text: rgba(29, 29, 31, 0.85);
+  --apple-glow: radial-gradient(circle, rgba(0, 113, 227, 0.1), rgba(175, 82, 222, 0.06) 45%, transparent 70%);
   --apple-radius-lg: 32px;
   --apple-radius-md: 24px;
   --apple-radius-sm: 999px;
@@ -11686,9 +11703,8 @@ html {
 
 body.apple-page,
 body {
-  background:
-    radial-gradient(circle at top, rgba(0, 113, 227, 0.08), transparent 32%),
-    linear-gradient(180deg, #fbfbfd 0%, #f5f5f7 48%, #ffffff 100%);
+  background: var(--apple-page-bg);
+  background-color: var(--apple-bg);
   color: var(--apple-text);
   font-family:
     -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
@@ -11715,7 +11731,7 @@ a:hover {
   gap: 1rem;
   padding: 0.9rem 1.2rem;
   border: 1px solid var(--apple-line);
-  background: rgba(255, 255, 255, 0.68);
+  background: var(--apple-glass);
   backdrop-filter: saturate(180%) blur(24px);
   -webkit-backdrop-filter: saturate(180%) blur(24px);
   border-radius: var(--apple-radius-sm);
@@ -11816,9 +11832,9 @@ a:hover {
   align-items: center;
   min-height: 44px;
   padding: 0.6rem 1rem;
-  border: 1px solid rgba(17, 24, 39, 0.08);
+  border: 1px solid var(--apple-chip-line);
   border-radius: var(--apple-radius-sm);
-  background: rgba(255, 255, 255, 0.86);
+  background: var(--apple-chip);
   color: var(--apple-text);
   font-size: 0.95rem;
   font-weight: 500;
@@ -11854,30 +11870,30 @@ a:hover {
 }
 
 .btn-primary {
-  border-color: var(--apple-blue);
-  background: var(--apple-blue);
+  border-color: var(--apple-accent-fill);
+  background: var(--apple-accent-fill);
   color: #fff;
 }
 
 .btn-primary:hover,
 .btn-primary:focus,
 .btn-primary:active {
-  border-color: var(--apple-blue-hover);
-  background: var(--apple-blue-hover);
+  border-color: var(--apple-accent-fill-hover);
+  background: var(--apple-accent-fill-hover);
   color: #fff;
 }
 
 .btn-secondary {
-  border: 1px solid rgba(17, 24, 39, 0.08);
-  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid var(--apple-chip-line);
+  background: var(--apple-chip);
   color: var(--apple-text);
 }
 
 .btn-secondary:hover,
 .btn-secondary:focus,
 .btn-secondary:active {
-  border-color: rgba(17, 24, 39, 0.12);
-  background: rgba(255, 255, 255, 1);
+  border-color: var(--apple-chip-line-hover);
+  background: var(--apple-chip-hover);
   color: var(--apple-text);
 }
 
@@ -11885,10 +11901,9 @@ a:hover {
   position: relative;
   overflow: hidden;
   padding: 1.25rem;
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--apple-frame-line);
   border-radius: 38px;
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(242, 244, 247, 0.96));
+  background: var(--apple-frame-bg);
   box-shadow: var(--apple-shadow);
 }
 
@@ -11896,7 +11911,7 @@ a:hover {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.45), transparent 55%);
+  background: linear-gradient(135deg, var(--apple-frame-sheen), transparent 55%);
   pointer-events: none;
 }
 
@@ -11989,7 +12004,7 @@ a:hover {
 }
 
 .apple-section-muted {
-  background: linear-gradient(180deg, rgba(245, 245, 247, 0.35), rgba(255, 255, 255, 0));
+  background: var(--apple-band);
 }
 
 .section-intro-block {
@@ -12076,7 +12091,7 @@ a:hover {
 .apple-app-card:hover {
   color: inherit;
   transform: translateY(-4px);
-  box-shadow: 0 22px 54px rgba(15, 23, 42, 0.12);
+  box-shadow: var(--apple-shadow-hover);
 }
 
 .apple-app-card h3 {
@@ -12129,7 +12144,7 @@ a:hover {
   padding: 0.7rem 1rem;
   border: 1px solid var(--apple-line);
   border-radius: var(--apple-radius-sm);
-  background: rgba(255, 255, 255, 0.95);
+  background: var(--apple-chip);
   color: var(--apple-text);
   font-weight: 500;
 }
@@ -12154,7 +12169,7 @@ a:hover {
 
 .content-section p,
 .content-section li {
-  color: rgba(29, 29, 31, 0.85);
+  color: var(--apple-content-text);
 }
 
 .footer {
@@ -12332,7 +12347,7 @@ body.apple-page::before {
   width: 70vw;
   height: 70vh;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(0, 113, 227, 0.1), rgba(175, 82, 222, 0.06) 45%, transparent 70%);
+  background: var(--apple-glow);
   filter: blur(40px);
   pointer-events: none;
   animation: apple-glow-drift 22s ease-in-out infinite;
@@ -12391,7 +12406,7 @@ body.apple-page::before {
 .apple-timeline-card.is-visible:hover {
   transform: translateY(-4px);
   border-color: rgba(0, 113, 227, 0.18);
-  box-shadow: 0 22px 54px rgba(15, 23, 42, 0.1);
+  box-shadow: var(--apple-shadow-hover);
 }
 
 .apple-app-card.is-visible:hover {
@@ -12486,5 +12501,193 @@ body.apple-page::before {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+}
+
+/* ===== Dark theme ===== */
+/* Auto (default) follows the system; data-theme on <html> forces light or dark */
+
+:root {
+  color-scheme: light;
+  background-color: var(--apple-bg);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --apple-bg: #000000;
+  --apple-surface: rgba(28, 28, 30, 0.72);
+  --apple-surface-solid: #1c1c1e;
+  --apple-line: rgba(255, 255, 255, 0.1);
+  --apple-text: #f5f5f7;
+  --apple-muted: #a1a1a6;
+  --apple-blue: #2997ff;
+  --apple-blue-hover: #47a8ff;
+  --apple-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  --apple-shadow-hover: 0 22px 54px rgba(0, 0, 0, 0.6);
+  --apple-page-bg:
+    radial-gradient(circle at top, rgba(41, 151, 255, 0.12), transparent 34%),
+    linear-gradient(180deg, #0b0b0d 0%, #000000 40%, #000000 100%);
+  --apple-glass: rgba(22, 22, 24, 0.72);
+  --apple-chip: rgba(44, 44, 46, 0.8);
+  --apple-chip-hover: #3a3a3c;
+  --apple-chip-line: rgba(255, 255, 255, 0.1);
+  --apple-chip-line-hover: rgba(255, 255, 255, 0.18);
+  --apple-frame-bg: linear-gradient(180deg, rgba(44, 44, 46, 0.9), rgba(22, 22, 24, 0.96));
+  --apple-frame-line: rgba(255, 255, 255, 0.08);
+  --apple-frame-sheen: rgba(255, 255, 255, 0.06);
+  --apple-band: linear-gradient(180deg, rgba(28, 28, 30, 0.5), rgba(0, 0, 0, 0));
+  --apple-content-text: rgba(245, 245, 247, 0.82);
+  --apple-glow: radial-gradient(circle, rgba(41, 151, 255, 0.16), rgba(191, 90, 242, 0.1) 45%, transparent 70%);
+  --sf-bg: transparent;
+  --sf-text: #f5f5f7;
+  --sf-system-gray-1: transparent;
+  --sf-system-gray-2: #2c2c2e;
+  --sf-surface-alpha: rgba(28, 28, 30, 0.6);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --apple-bg: #000000;
+    --apple-surface: rgba(28, 28, 30, 0.72);
+    --apple-surface-solid: #1c1c1e;
+    --apple-line: rgba(255, 255, 255, 0.1);
+    --apple-text: #f5f5f7;
+    --apple-muted: #a1a1a6;
+    --apple-blue: #2997ff;
+    --apple-blue-hover: #47a8ff;
+    --apple-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    --apple-shadow-hover: 0 22px 54px rgba(0, 0, 0, 0.6);
+    --apple-page-bg:
+      radial-gradient(circle at top, rgba(41, 151, 255, 0.12), transparent 34%),
+      linear-gradient(180deg, #0b0b0d 0%, #000000 40%, #000000 100%);
+    --apple-glass: rgba(22, 22, 24, 0.72);
+    --apple-chip: rgba(44, 44, 46, 0.8);
+    --apple-chip-hover: #3a3a3c;
+    --apple-chip-line: rgba(255, 255, 255, 0.1);
+    --apple-chip-line-hover: rgba(255, 255, 255, 0.18);
+    --apple-frame-bg: linear-gradient(180deg, rgba(44, 44, 46, 0.9), rgba(22, 22, 24, 0.96));
+    --apple-frame-line: rgba(255, 255, 255, 0.08);
+    --apple-frame-sheen: rgba(255, 255, 255, 0.06);
+    --apple-band: linear-gradient(180deg, rgba(28, 28, 30, 0.5), rgba(0, 0, 0, 0));
+    --apple-content-text: rgba(245, 245, 247, 0.82);
+    --apple-glow: radial-gradient(circle, rgba(41, 151, 255, 0.16), rgba(191, 90, 242, 0.1) 45%, transparent 70%);
+    --sf-bg: transparent;
+    --sf-text: #f5f5f7;
+    --sf-system-gray-1: transparent;
+    --sf-system-gray-2: #2c2c2e;
+    --sf-surface-alpha: rgba(28, 28, 30, 0.6);
+  }
+}
+
+body.apple-page {
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.apple-page h1,
+.apple-page h2,
+.apple-page h3,
+.apple-page h4,
+.apple-page h5,
+.apple-page h6,
+.apple-page strong,
+.apple-page b {
+  color: var(--apple-text);
+}
+
+/* ===== Theme switcher (injected by main.js) ===== */
+
+.apple-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.theme-switch {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--apple-chip-line);
+  border-radius: var(--apple-radius-sm);
+  background: var(--apple-chip);
+}
+
+.theme-switch button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--apple-muted);
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.theme-switch button:hover {
+  color: var(--apple-text);
+}
+
+.theme-switch button:focus-visible {
+  outline: 2px solid var(--apple-blue);
+  outline-offset: 1px;
+}
+
+.theme-switch button[aria-pressed="true"] {
+  background: var(--apple-surface-solid);
+  color: var(--apple-text);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.theme-switch button:active {
+  transform: scale(0.92);
+}
+
+.theme-switch svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 575.98px) {
+  .apple-nav-actions {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}
+
+/* Footer link + back-to-top follow the theme */
+.apple-page .footer a.theme-link {
+  color: var(--apple-text);
+  text-decoration: underline;
+  text-decoration-color: var(--apple-line);
+  text-underline-offset: 3px;
+}
+
+.apple-page .footer a.theme-link:hover {
+  color: var(--apple-blue);
+}
+
+.apple-page #topcontrol {
+  background: var(--apple-text);
+  color: var(--apple-bg);
+  box-shadow: var(--apple-shadow);
+}
+
+.apple-page #topcontrol:hover {
+  background: var(--apple-blue);
+  color: #fff;
+}
+
+/* Product pages: space between stacked hero columns on small screens */
+@media (max-width: 991.98px) {
+  .apple-product-hero .row > [class*="col-"] + [class*="col-"] {
+    margin-top: 2rem;
+  }
+
+  .apple-product-hero .apple-device-frame-compact {
+    margin-left: auto;
+    margin-right: auto;
   }
 }
