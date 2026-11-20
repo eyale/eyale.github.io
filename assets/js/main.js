@@ -60,11 +60,15 @@ $(document).ready(function() {
         if (reduceMotion) return;
         var value = card.querySelector && card.querySelector('.stat-value');
         if (!value) return;
-        var text = value.textContent;
-        var match = text.match(/^(\d+(?:\.\d+)?)(.*)$/);
+        // Animate the existing text node so i18n keeps track of its source text
+        var node = value.firstChild;
+        if (!node || node.nodeType !== 3) return;
+        var text = node.nodeValue;
+        var match = text.match(/^(\d+(?:[.,]\d+)?)(.*)$/);
         if (!match) return;
-        var end = parseFloat(match[1]);
-        var decimals = (match[1].split('.')[1] || '').length;
+        var decimalMark = match[1].indexOf(',') !== -1 ? ',' : '.';
+        var end = parseFloat(match[1].replace(',', '.'));
+        var decimals = (match[1].split(/[.,]/)[1] || '').length;
         var suffix = match[2];
         var duration = 1400;
         var start = null;
@@ -72,9 +76,10 @@ $(document).ready(function() {
             if (start === null) start = ts;
             var t = Math.min((ts - start) / duration, 1);
             var eased = 1 - Math.pow(1 - t, 3);
-            value.textContent = (end * eased).toFixed(decimals) + suffix;
+            node.nodeValue = (end * eased).toFixed(decimals).replace('.', decimalMark) + suffix;
             if (t < 1) requestAnimationFrame(step);
-            else value.textContent = text;
+            else if (window.siteI18n) window.siteI18n.reapply();
+            else node.nodeValue = text;
         }
         requestAnimationFrame(step);
     }

@@ -12725,3 +12725,47 @@ body.apple-page {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ===== Language switcher (injected by i18n.js) ===== */
+
+.lang-switch {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--apple-chip-line);
+  border-radius: var(--apple-radius-sm);
+  background: var(--apple-chip);
+}
+
+.lang-switch button {
+  min-width: 44px;
+  height: 36px;
+  padding: 0 0.6rem;
+  border: 0;
+  border-radius: var(--apple-radius-sm);
+  background: transparent;
+  color: var(--apple-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.lang-switch button:hover {
+  color: var(--apple-text);
+}
+
+.lang-switch button:focus-visible {
+  outline: 2px solid var(--apple-blue);
+  outline-offset: 1px;
+}
+
+.lang-switch button[aria-pressed="true"] {
+  background: var(--apple-surface-solid);
+  color: var(--apple-text);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.lang-switch button:active {
+  transform: scale(0.94);
+}
