@@ -165,8 +165,18 @@ Object.assign(window.I18N_UK, {
         'Динозаври, замки, принцеси й машинки, окремі літери від A до Z і цифри, а також абетка та таблиця цифр від 0 до 9.',
     'Rewards': 'Нагороди',
     'Stickers and Dini the dino': 'Наліпки та динозаврик Діні',
-    'Finish a page to earn a sticker, with confetti and Dini the dino cheering you on.':
-        'Завершуй сторінку й отримуй наліпку — з конфеті та підбадьорливим динозавриком Діні.',
+    'Finish a page to see it on a celebration card with a new sticker, fireworks in the page\'s own colors and Dini the dino cheering you on.':
+        'Заверши сторінку — і побачиш її на святковій картці з новою наліпкою, феєрверком у кольорах малюнка та динозавриком Діні, який тебе підбадьорює.',
+    'Barvynka Studio on iPad: a T-Rex coloring page with tools on the left and crayons on the right':
+        'Barvynka Studio на iPad: розмальовка з тиранозавром, інструменти ліворуч, олівці праворуч',
+    'New in 1.2': 'Нове в 1.2',
+    'Bright, chunky and playful': 'Яскраво, просто й весело',
+    'A new crayon-box look with big outlined buttons, a larger canvas with tools at the sides, and gentle animations with sound and haptics. Reduce Motion turns them into simple fades.':
+        'Новий вигляд у стилі коробки олівців: великі кнопки з контуром, більше полотно з інструментами по боках і м’які анімації зі звуком і вібрацією. Зі «Зменшенням руху» вони стають простою появою.',
+    'Little mode': 'Режим для малечі',
+    'Made for the youngest': 'Для наймолодших',
+    'Little mode keeps just tap-to-fill, crayon, glitter and eraser, with extra-big buttons for small hands.':
+        'У режимі для малечі лише заливка дотиком, олівець, блискітки й гумка, а кнопки ще більші для маленьких рук.',
     'Photos': 'Фото',
     'Photo to coloring page': 'Розмальовка з фото',
     'Turn any photo into a coloring page, right on the device. Grown-ups only, behind a parental gate.':
