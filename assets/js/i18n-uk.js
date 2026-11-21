@@ -160,9 +160,9 @@ Object.assign(window.I18N_UK, {
     'Pencil crayon with paper grain, pressure and tilt shading, plus marker, glitter and eraser in three sizes. Fingers work too, and tap-to-fill never leaks through outlines.':
         'Олівець із текстурою паперу, що реагує на натиск і нахил, а також маркер, блискітки та гумка трьох розмірів. Можна малювати й пальцем, а заливка дотиком ніколи не виходить за контури.',
     'Pages': 'Сторінки',
-    '118 pages to color': '118 сторінок для розмальовування',
-    'Dinos, castles, princesses and cars, single letters A to Z and digits, plus an ABC and a 0 to 9 chart.':
-        'Динозаври, замки, принцеси й машинки, окремі літери від A до Z і цифри, а також абетка та таблиця цифр від 0 до 9.',
+    '100+ pages to color': 'Понад 100 сторінок для розмальовування',
+    'Dinos, castles, princesses and cars, Hanukkah and New Year, single letters A to Z and digits, plus an ABC and a 0 to 9 chart.':
+        'Динозаври, замки, принцеси й машинки, Ханука й Новий рік, окремі літери від A до Z і цифри, а також абетка та таблиця цифр від 0 до 9.',
     'Rewards': 'Нагороди',
     'Stickers and Dini the dino': 'Наліпки та динозаврик Діні',
     'Finish a page to see it on a celebration card with a new sticker, fireworks in the page\'s own colors and Dini the dino cheering you on.':
