@@ -127,17 +127,17 @@ window.I18N_UK = {
 
     'Side projects presented like product launches.': 'Власні проєкти, представлені як запуск продукту.',
     'Featured App': 'Обраний застосунок',
-    'Designed to increase awareness of Jewish holidays and support observance in a focused, practical way.':
-        'Допомагає пам’ятати про єврейські свята й дотримуватися традицій — зосереджено та практично.',
+    'A Jewish calendar companion with candle-lighting times, every zman of the day and daily Torah reading, in a look that follows the sky.':
+        'Єврейський календар із часом запалювання свічок, усіма зманім дня та щоденним читанням Тори в оформленні, що змінюється разом із небом.',
     'Open app page': 'Відкрити сторінку',
     'Zmanim icon': 'Іконка Zmanim',
     'Utility App': 'Утиліта',
-    'A lightweight location-sharing experience built for fast, no-friction communication.':
-        'Легкий спосіб поділитися місцезнаходженням — швидко й без зайвих кроків.',
+    'Your exact location to the metre, in decimal, DMS, UTM or MGRS, ready to copy, share or open in maps. Now on Apple Watch.':
+        'Точне місцезнаходження з точністю до метра в десяткових градусах, DMS, UTM або MGRS — скопіюйте, надішліть чи відкрийте на карті. Тепер і на Apple Watch.',
     'Coords icon': 'Іконка Coords',
     'iPad App for Kids': 'Застосунок для дітей на iPad',
-    'A calm, private coloring app for young children, made for iPad and Apple Pencil.':
-        'Спокійна та приватна розмальовка для малюків, створена для iPad і Apple Pencil.',
+    'A calm, private creative studio for little ones on iPad: coloring, tracing letters and numbers, mazes and games.':
+        'Спокійна та приватна творча студія для малечі на iPad: розмальовки, прописи літер і цифр, лабіринти та ігри.',
     'Barvynka Studio icon': 'Іконка Barvynka Studio',
     'Always happy to talk mobile, product engineering, and side projects.':
         'Завжди радий поговорити про мобільну й продуктову розробку та власні проєкти.',
@@ -147,102 +147,196 @@ window.I18N_UK = {
 Object.assign(window.I18N_UK, {
     /* ---- Barvynka Studio ---- */
     'Barvynka Studio | Anton Honcharov': 'Barvynka Studio | Антон Гончаров',
-    'Barvynka Studio, a coloring app for young children on iPad, by Anton Honcharov.':
-        'Barvynka Studio — розмальовка для малюків на iPad від Антона Гончарова.',
-    'iPad app for kids': 'Застосунок для дітей на iPad',
-    'Barvynka Studio: coloring that feels like play.': 'Barvynka Studio: розмальовка, що схожа на гру.',
-    'A calm, private coloring app for young children, made for iPad and Apple Pencil. No accounts, no ads, no internet needed.':
-        'Спокійна та приватна розмальовка для малюків, створена для iPad і Apple Pencil. Без акаунтів, без реклами, без інтернету.',
+    'Barvynka Studio, a calm creative studio for children 5 and under on iPad: coloring, tracing, mazes and games, by Anton Honcharov.':
+        'Barvynka Studio — спокійна творча студія для дітей до 5 років на iPad: розмальовки, прописи, лабіринти та ігри від Антона Гончарова.',
+    'iPad app for kids 5 and under': 'Застосунок на iPad для дітей до 5 років',
+    'Barvynka Studio: a calm creative studio for little ones.': 'Barvynka Studio: спокійна творча студія для малечі.',
+    'Coloring, letter and number tracing, shapes, mazes, ABC and 123 cards, and tic-tac-toe, made for iPad and Apple Pencil. Free, with no ads, no in-app purchases, no accounts and no internet needed.':
+        'Розмальовки, прописи літер і цифр, фігури, лабіринти, картки ABC і 123 та хрестики-нулики для iPad і Apple Pencil. Безкоштовно, без реклами, без вбудованих покупок, без акаунтів і без інтернету.',
     'Download Barvynka Studio on the App Store': 'Завантажити Barvynka Studio в App Store',
-    'Barvynka Studio on iPad: a T-Rex coloring page with the crayon tray':
-        'Barvynka Studio на iPad: розмальовка з тиранозавром і панеллю олівців',
-    'Crayons that feel real': 'Олівці, як справжні',
-    'Pencil crayon with paper grain, pressure and tilt shading, plus marker, glitter and eraser in three sizes. Fingers work too, and tap-to-fill never leaks through outlines.':
-        'Олівець із текстурою паперу, що реагує на натиск і нахил, а також маркер, блискітки та гумка трьох розмірів. Можна малювати й пальцем, а заливка дотиком ніколи не виходить за контури.',
-    'Pages': 'Сторінки',
-    '100+ pages to color': 'Понад 100 сторінок для розмальовування',
-    'Dinos, castles, princesses and cars, Hanukkah and New Year, single letters A to Z and digits, plus an ABC and a 0 to 9 chart.':
-        'Динозаври, замки, принцеси й машинки, Ханука й Новий рік, окремі літери від A до Z і цифри, а також абетка та таблиця цифр від 0 до 9.',
-    'Rewards': 'Нагороди',
-    'Stickers and Dini the dino': 'Наліпки та динозаврик Діні',
-    'Finish a page to see it on a celebration card with a new sticker, fireworks in the page\'s own colors and Dini the dino cheering you on.':
-        'Заверши сторінку — і побачиш її на святковій картці з новою наліпкою, феєрверком у кольорах малюнка та динозавриком Діні, який тебе підбадьорює.',
     'Barvynka Studio on iPad: a T-Rex coloring page with tools on the left and crayons on the right':
         'Barvynka Studio на iPad: розмальовка з тиранозавром, інструменти ліворуч, олівці праворуч',
-    'New in 1.2': 'Нове в 1.2',
-    'Bright, chunky and playful': 'Яскраво, просто й весело',
-    'A new crayon-box look with big outlined buttons, a larger canvas with tools at the sides, and gentle animations with sound and haptics. Reduce Motion turns them into simple fades.':
-        'Новий вигляд у стилі коробки олівців: великі кнопки з контуром, більше полотно з інструментами по боках і м’які анімації зі звуком і вібрацією. Зі «Зменшенням руху» вони стають простою появою.',
-    'Little mode': 'Режим для малечі',
-    'Made for the youngest': 'Для наймолодших',
-    'Little mode keeps just tap-to-fill, crayon, glitter and eraser, with extra-big buttons for small hands.':
-        'У режимі для малечі лише заливка дотиком, олівець, блискітки й гумка, а кнопки ще більші для маленьких рук.',
+    'New in 1.7': 'Нове в 1.7',
+    'Write letters and numbers': 'Пишемо літери та цифри',
+    'Trace big letters and the numbers 0 to 10 with a finger or Apple Pencil, in English, Hebrew, Ukrainian or Ukrainian in Latin letters. A glowing star shows where to go next, an arrow shows which way, and every finished letter bounces to life and is spoken aloud.':
+        'Обводь великі літери та цифри від 0 до 10 пальцем або Apple Pencil — англійською, івритом, українською чи українською латинкою. Сяйлива зірочка підказує, куди далі, стрілка — в який бік, а кожна готова літера оживає й промовляється вголос.',
+    'Little and Big mode': 'Малий і Великий режими',
+    'Grows with your child': 'Росте разом із дитиною',
+    'Little mode is wide and forgiving for the youngest. Big mode is tighter, adds lowercase letters and a bigger maze.':
+        'Малий режим широкий і поблажливий для наймолодших. Великий — точніший, додає малі літери та більший лабіринт.',
+    'Coloring': 'Розмальовки',
+    'Crayons that feel real': 'Олівці, як справжні',
+    'Tap a shape and it fills without leaking through the outlines. Or draw with Apple Pencil or a finger: crayon with paper grain, pressure and tilt shading, marker, glitter and eraser in three sizes. A resting palm never erases the drawing.':
+        'Торкнися фігури — і вона заллється кольором, не виходячи за контури. Або малюй Apple Pencil чи пальцем: олівець із текстурою паперу, що реагує на натиск і нахил, маркер, блискітки та гумка трьох розмірів. Долоня, що лежить на екрані, ніколи не стирає малюнок.',
+    'Pages': 'Сторінки',
+    '100+ pages to color': 'Понад 100 сторінок для розмальовування',
+    'Dinosaurs, castles, princesses and cars, Hanukkah and New Year, every letter A to Z and the digits 0 to 9.':
+        'Динозаври, замки, принцеси й машинки, Ханука й Новий рік, кожна літера від A до Z і цифри від 0 до 9.',
+    'Play and learn': 'Граємо й навчаємося',
+    'Shapes, mazes and cards': 'Фігури, лабіринти й картки',
+    'Drag shapes onto 50 animals or match numbers to dots, help Dini through a maze to collect puzzle pieces, and flip ABC and 123 cards with pictures and spoken words.':
+        'Перетягуй фігури на 50 тварин або зіставляй цифри з крапками, допомагай Діні пройти лабіринт і збирати частинки пазла, гортай картки ABC і 123 з малюнками та озвученими словами.',
+    'Games': 'Ігри',
+    'Tic-tac-toe with Dini': 'Хрестики-нулики з Діні',
+    'Play against Dini on three levels, or with a friend on the same iPad. Every game and finished page earns a sticker for the sticker book.':
+        'Грай проти Діні на трьох рівнях або з другом на одному iPad. Кожна гра й завершена сторінка приносять наліпку в альбом.',
     'Photos': 'Фото',
     'Photo to coloring page': 'Розмальовка з фото',
-    'Turn any photo into a coloring page, right on the device. Grown-ups only, behind a parental gate.':
-        'Перетворіть будь-яке фото на розмальовку прямо на пристрої. Лише для дорослих, під батьківським захистом.',
+    'With a grown-up\'s help, turn a photo of a pet or a favorite toy into a coloring page. Photos stay on the iPad and are never uploaded.':
+        'З допомогою дорослого перетвори фото улюбленця чи іграшки на розмальовку. Фото залишаються на iPad і нікуди не завантажуються.',
+    'Profiles': 'Профілі',
+    'A space for every child': 'Свій простір для кожної дитини',
+    'Each child gets a profile with an animal avatar and their own My Art gallery. Light, Dark or Auto theme, and the coloring paper always stays white.':
+        'Кожна дитина має профіль з аватаркою-твариною та власну галерею «Мої малюнки». Світла, темна або автоматична тема, а папір для розмальовок завжди лишається білим.',
     'Privacy': 'Приватність',
     'Offline and private': 'Офлайн і приватно',
-    'No accounts, ads, analytics or third-party SDKs. Drawings and profiles stay on the iPad.':
-        'Без акаунтів, реклами, аналітики та сторонніх SDK. Малюнки й профілі залишаються на iPad.',
+    'No ads, in-app purchases, accounts, analytics or third-party SDKs. The app works fully offline and nothing in it links out to the web.':
+        'Без реклами, вбудованих покупок, акаунтів, аналітики та сторонніх SDK. Застосунок повністю працює офлайн і не має жодних посилань в інтернет.',
     'Grown-ups': 'Для дорослих',
-    'Parent controls and drawing timer': 'Батьківський контроль і таймер малювання',
-    'A grown-up gate guards settings and deleting. A drawing-time limit (15 minutes by default) ends with a gentle break screen.':
-        'Налаштування й видалення захищені батьківським доступом. Ліміт часу на малювання (типово 15 хвилин) завершується м’яким екраном перерви.',
+    'Grown-up gate and play time': 'Батьківський захист і час гри',
+    'Settings and deleting are locked behind a multiplication question written in words. Set play time per session or per day; when it is up, art is saved and Dini suggests a break.':
+        'Налаштування й видалення захищені запитанням на множення, записаним словами. Задайте час гри на сеанс або на день: коли він мине, малюнки збережуться, а Діні запропонує перерву.',
     'Questions or feedback?': 'Запитання чи відгуки?',
     'Write to': 'Пишіть на',
     '. I usually reply within a few days.': '. Зазвичай відповідаю протягом кількох днів.',
 
     /* ---- Coords ---- */
     'Coords | Anton Honcharov': 'Coords | Антон Гончаров',
-    'Coords app by Anton Honcharov.': 'Застосунок Coords від Антона Гончарова.',
-    'Share your location with almost no friction.': 'Діліться місцезнаходженням майже без зусиль.',
-    'Coords is a lightweight utility app for quickly sending your current location to family or friends without unnecessary steps.':
-        'Coords — легка утиліта, щоб швидко надіслати своє поточне місцезнаходження рідним чи друзям без зайвих кроків.',
+    'Coords by Anton Honcharov: your exact location in decimal, DMS, UTM or MGRS, ready to copy, share or open in maps, on iPhone, iPad and Apple Watch.':
+        'Coords від Антона Гончарова: ваше точне місцезнаходження в десяткових градусах, DMS, UTM або MGRS — скопіюйте, надішліть чи відкрийте на карті на iPhone, iPad і Apple Watch.',
+    'Coords 2.0': 'Coords 2.0',
+    'Your exact location, beautifully.': 'Ваше точне місцезнаходження — красиво.',
+    'Coords shows exactly where you are, to the metre, and makes it easy to pass on. Copy, share or open it in Apple Maps, Google Maps or Waze, on iPhone, iPad and Apple Watch.':
+        'Coords показує, де саме ви є, з точністю до метра, і дає змогу легко цим поділитися. Копіюйте, надсилайте або відкривайте в Apple Maps, Google Maps чи Waze на iPhone, iPad і Apple Watch.',
     'Download Coords on the App Store': 'Завантажити Coords в App Store',
-    'Coords app preview': 'Попередній перегляд застосунку Coords',
-    'Use Case': 'Сценарій',
-    'Built for urgency and simplicity.': 'Створено для термінових ситуацій і простоти.',
-    'When you need to send your location quickly, the app keeps the flow direct and understandable so users can act immediately.':
-        'Коли потрібно швидко надіслати місцезнаходження, застосунок робить усе прямо й зрозуміло, щоб діяти одразу.',
-    'Principle': 'Принцип',
-    'The interface gets out of the way.': 'Інтерфейс не заважає.',
-    'Coords emphasizes speed, familiar interactions, and clear outcomes instead of feature overload.':
-        'Coords робить ставку на швидкість, звичні дії та зрозумілий результат замість надлишку функцій.',
+    'Coords on iPhone: latitude and longitude in large numbers, DMS below, with Open in Maps, Share and Refresh buttons':
+        'Coords на iPhone: широта й довгота великими цифрами, нижче DMS, кнопки «Відкрити на карті», «Поділитися» та «Оновити»',
+    'Formats': 'Формати',
+    'Your coordinates, your way': 'Координати так, як вам зручно',
+    'Latitude and longitude in decimal degrees, or switch to DMS, UTM or MGRS with a tap. Accuracy and how fresh the fix is are always visible, plus altitude and compass heading when the device provides them.':
+        'Широта й довгота в десяткових градусах або, одним дотиком, у DMS, UTM чи MGRS. Точність і давність визначення завжди на виду, а також висота й напрямок компаса, якщо пристрій їх надає.',
+    'Sharing': 'Поширення',
+    'Share in a second': 'Поділитися за секунду',
+    'Copy your coordinates with one tap, send them by Messages, Mail or any app, or open the spot in Apple Maps, Google Maps or Waze.':
+        'Скопіюйте координати одним дотиком, надішліть через Повідомлення, Пошту чи будь-який застосунок або відкрийте місце в Apple Maps, Google Maps чи Waze.',
+    'Apple Watch': 'Apple Watch',
+    'On your wrist': 'На вашому зап’ясті',
+    'Your coordinates in every format on Apple Watch. Add Coords to a watch face to see your last position at a glance.':
+        'Ваші координати в будь-якому форматі на Apple Watch. Додайте Coords на циферблат, щоб бачити останнє місцезнаходження з першого погляду.',
+    'Private by design': 'Приватність за задумом',
+    'No accounts, no ads, no tracking. Your location stays on your device unless you choose to share it.':
+        'Без акаунтів, без реклами, без відстеження. Ваше місцезнаходження лишається на пристрої, доки ви самі ним не поділитеся.',
+    'Design': 'Дизайн',
+    'Calm and easy to read': 'Спокійно й читабельно',
+    'A clean design with light and dark mode, smooth animations that respect Reduce Motion, and large monospaced numbers that are easy to read and read out.':
+        'Чистий дизайн зі світлою й темною темою, плавні анімації з урахуванням «Зменшення руху» та великі моноширинні цифри, які легко читати й диктувати.',
+    'Use cases': 'Сценарії',
+    'For when it matters': 'Коли це важливо',
+    'Hiking, sailing, field work, search and rescue, geocaching, or simply telling someone exactly where you are.':
+        'Походи, вітрильний спорт, польові роботи, пошуково-рятувальні операції, геокешинг або просто щоб точно сказати комусь, де ви.',
+    'Screenshots': 'Скриншоти',
+    'Rebuilt from the ground up.': 'Перебудовано з нуля.',
+    'Coords 2.0 is a new app for iPhone, iPad and Apple Watch, with a fresh design in light and dark.':
+        'Coords 2.0 — новий застосунок для iPhone, iPad і Apple Watch зі свіжим дизайном у світлій і темній темі.',
+    'Coords in dark mode with the location in decimal degrees and DMS': 'Coords у темній темі з місцезнаходженням у десяткових градусах і DMS',
+    'Dark mode': 'Темна тема',
+    'The same location shown in UTM': 'Те саме місцезнаходження в UTM',
+    'Open in menu with Apple Maps, Google Maps and Waze': 'Меню «Відкрити в» з Apple Maps, Google Maps і Waze',
+    'Open in Maps': 'Відкрити на карті',
+    'Coords on Apple Watch with latitude, longitude and DMS': 'Coords на Apple Watch із широтою, довготою та DMS',
 
     /* ---- Zmanim ---- */
     'Zmanim | Anton Honcharov': 'Zmanim | Антон Гончаров',
-    'Zmanim app by Anton Honcharov.': 'Застосунок Zmanim від Антона Гончарова.',
-    'A calm, focused app for Jewish holidays and daily observance.': 'Спокійний і зосереджений застосунок для єврейських свят і щоденних традицій.',
-    'Zmanim helps people stay aware of key times and traditions with a simple, accessible mobile experience.':
-        'Zmanim допомагає пам’ятати про важливі часи й традиції завдяки простому та доступному мобільному застосунку.',
+    'Zmanim by Anton Honcharov: a Jewish calendar companion with candle-lighting times, every zman of the day, holidays and daily Torah and Tehillim, in a look that follows the sky.':
+        'Zmanim від Антона Гончарова: єврейський календар із часом запалювання свічок, усіма зманім дня, святами й щоденним читанням Тори та Теілім в оформленні, що змінюється разом із небом.',
+    'Zmanim 4.8': 'Zmanim 4.8',
+    'A Jewish calendar companion that follows the sky.': 'Єврейський календар, що змінюється разом із небом.',
+    'Holidays, candle-lighting times, zmanim and daily Torah reading in one place, built around your location. Zmanim makes essential Jewish calendar information easy to read and use every day.':
+        'Свята, час запалювання свічок, зманім і щоденне читання Тори в одному місці, з прив’язкою до вашого місцезнаходження. Zmanim робить головне з єврейського календаря зручним для читання й щоденного користування.',
     'Download Zmanim on the App Store': 'Завантажити Zmanim в App Store',
-    'Zmanim on iPhone: today is 7 Kislev 5787, with a countdown to Friday candle lighting in Jerusalem':
-        'Zmanim на iPhone: сьогодні 7 кислева 5787 року, зворотний відлік до запалювання свічок у п’ятницю в Єрусалимі',
-    'Purpose': 'Мета',
-    'Designed to be useful immediately.': 'Корисний з першої хвилини.',
-    'The app is centered on clarity, speed, and a low-friction experience that helps users stay connected to important moments and observances.':
-        'Застосунок зосереджений на ясності, швидкості й простоті, щоб користувачі не пропускали важливих моментів і традицій.',
-    'Approach': 'Підхід',
-    'Simple interface, respectful pace.': 'Простий інтерфейс, шанобливий темп.',
-    'The product focuses on readable information architecture and an interface that feels lightweight rather than crowded.':
-        'Продукт робить ставку на зрозумілу структуру інформації та легкий, а не перевантажений інтерфейс.',
-    'New in 4.6': 'Нове у 4.6',
-    'Today first, in light and dark.': 'Спершу — сьогодні, у світлій і темній темі.',
-    'A Today card with the Hebrew date and a countdown to the next candle lighting, a Past and Upcoming switch, a reworked dark theme and a refreshed widget.':
-        'Картка «Сьогодні» з єврейською датою та відліком до наступного запалювання свічок, перемикач «Минулі / Майбутні», перероблена темна тема й оновлений віджет.',
-    'Home screen with the Gregorian and Hebrew date and the weekly parasha': 'Головний екран із григоріанською та єврейською датою і тижневою главою Тори',
-    'Home': 'Головна',
-    'Upcoming events in dark mode with the Today card on top': 'Майбутні події в темній темі з карткою «Сьогодні» вгорі',
-    'Upcoming': 'Майбутні',
-    'Past events with relative day labels': 'Минулі події з відносними позначками днів',
-    'Past': 'Минулі',
-    'Notification settings for candle lighting and fasts': 'Налаштування сповіщень про запалювання свічок і пости',
-    'Notifications': 'Сповіщення'
+    'Zmanim home screen: 2 Tevet 5787, Chanukah 8th day, the next zman Dawn at 05:12 and today’s reading':
+        'Головний екран Zmanim: 2 тевета 5787 року, 8-й день Хануки, наступний зман — світанок о 05:12 і сьогоднішнє читання',
+    'New in 4.8': 'Нове в 4.8',
+    'A new look that follows the sky': 'Новий вигляд, що змінюється з небом',
+    'The background changes with the time of day: night, dawn, sunrise, day, sunset and nightfall. Glass cards, clearer text, larger text sizes and a short sunrise animation when the app opens.':
+        'Фон змінюється з часом доби: ніч, світанок, схід сонця, день, захід і настання ночі. Скляні картки, чіткіший текст, підтримка великих розмірів шрифту й коротка анімація сходу сонця під час відкриття.',
+    'Every zman of the day': 'Усі зманім дня',
+    'The next zman on Home with a live countdown, and a full day of zmanim by GRA, MGA or Baal HaTanya. An Omer counter appears during the Omer season.':
+        'Наступний зман на головному екрані з живим відліком і повний перелік зманім дня за ГРА, МГА або Баал га-Таньєю. Під час Омеру з’являється лічильник Омеру.',
+    'Calendar': 'Календар',
+    'Shabbat, holidays and fasts': 'Шабат, свята й пости',
+    'Candle-lighting and Havdalah times, fast times and holiday details for your location, with optional notifications for the categories you choose.':
+        'Час запалювання свічок і Гавдали, час постів і подробиці свят для вашого місця, з необов’язковими сповіщеннями для обраних категорій.',
+    'Daily reading': 'Щоденне читання',
+    'Torah and Tehillim in Hebrew': 'Тора й Теілім івритом',
+    'The aliyah of the day, the full weekly parasha, the haftarah and daily Tehillim on a 30-day cycle, with nikud and cantillation marks, adjustable size and offline Chumash and Tehillim.':
+        'Алія дня, повна тижнева глава, гафтара й щоденні Теілім за 30-денним циклом, з огласовками й знаками кантиляції, змінним розміром і офлайн-доступом до Хумашу та Теілім.',
+    'Widget': 'Віджет',
+    'Zmanim on your Home Screen': 'Zmanim на головному екрані',
+    'A widget that follows the sky, with a live countdown to the next zman and the day’s Tehillim.':
+        'Віджет, що змінюється з небом, із живим відліком до наступного зману й Теілім дня.',
+    'Settings': 'Налаштування',
+    'Your customs': 'Ваші звичаї',
+    'Choose the zmanim opinion, candle-lighting minutes and the havdalah rule. Hebrew text: Miqra according to the Masorah (MAM) via Sefaria; calendar data: Hebcal.':
+        'Оберіть думку щодо зманім, кількість хвилин для запалювання свічок і правило Гавдали. Текст івритом: Miqra according to the Masorah (MAM) через Sefaria; дані календаря: Hebcal.',
+    'From dawn to nightfall.': 'Від світанку до ночі.',
+    'The same day in the app, from a full list of zmanim to the Torah reader and the sky-colored themes.':
+        'Той самий день у застосунку: від повного списку зманім до читання Тори й тем у кольорах неба.',
+    'A full day of zmanim in Jerusalem by the GRA opinion, from dawn to nightfall':
+        'Повний день зманім в Єрусалимі за думкою ГРА, від світанку до ночі',
+    'Zmanim': 'Zmanim',
+    'The Torah reader with Hebrew text, nikud and cantillation marks': 'Читання Тори з текстом івритом, огласовками й знаками кантиляції',
+    'Home screen in sunset colors': 'Головний екран у кольорах заходу сонця',
+    'Sunset': 'Захід сонця',
+    'Home screen at night in the dark theme': 'Головний екран уночі в темній темі',
+    'Night': 'Ніч'
 });
 
 Object.assign(window.I18N_UK, {
     'Senior iOS Developer / Squad Lead': 'Senior iOS розробник / Squad Lead',
     'Swift 6, SwiftUI, UIKit, Combine, Concurrency, AVFoundation, Core Image, Core Graphics, Apollo GraphQL, Firestore, Firebase, React Native, React, Redux, TypeScript, Node.js, AWS (Lambda, DynamoDB, S3), Braze, and CI/CD.':
         'Swift 6, SwiftUI, UIKit, Combine, Concurrency, AVFoundation, Core Image, Core Graphics, Apollo GraphQL, Firestore, Firebase, React Native, React, Redux, TypeScript, Node.js, AWS (Lambda, DynamoDB, S3), Braze і CI/CD.'
+});
+
+Object.assign(window.I18N_UK, {
+    /* ---- Torqline ---- */
+    'Car Diagnostics App': 'Діагностика авто',
+    'Read fault codes and live engine data with a vLinker OBD-II adapter. Read-only first, private by design.':
+        'Читайте коди помилок і живі дані двигуна через адаптер vLinker OBD-II. Спершу лише читання, приватність за задумом.',
+    'Torqline icon': 'Іконка Torqline',
+    'Torqline | Anton Honcharov': 'Torqline | Антон Гончаров',
+    'Torqline, a read-only-first OBD-II car diagnostics app for iPhone with a Vgate vLinker adapter, by Anton Honcharov.':
+        'Torqline — застосунок для діагностики авто через OBD-II на iPhone з адаптером Vgate vLinker, що за замовчуванням лише читає дані. Від Антона Гончарова.',
+    'iPhone app for car diagnostics': 'Застосунок на iPhone для діагностики авто',
+    'Torqline: know what your car is telling you.': 'Torqline: розумійте, що каже ваше авто.',
+    'Read fault codes, watch live engine data and check your battery with a Vgate vLinker OBD-II adapter. Read-only by default, no accounts, no cloud.':
+        'Читайте коди помилок, стежте за живими даними двигуна й перевіряйте акумулятор з адаптером Vgate vLinker OBD-II. Типово лише читання, без акаунтів і без хмари.',
+    'Torqline app icon: a dark gauge with a yellow-to-red arc': 'Іконка Torqline: темний прилад зі шкалою від жовтого до червоного',
+    'Diagnostics': 'Діагностика',
+    'Fault codes in plain words': 'Коди помилок простими словами',
+    'Stored, pending and permanent engine codes, plus codes from other modules such as ABS, transmission and body. Each code gets a card with a verdict, a plain explanation, self-checks and freeze-frame data.':
+        'Збережені, очікувані й постійні коди двигуна, а також коди інших модулів, як-от ABS, трансмісії та кузова. Для кожного коду — картка з висновком, простим поясненням, самоперевірками й даними freeze frame.',
+    'Live': 'Наживо',
+    'Live engine data': 'Живі дані двигуна',
+    'Gauges for every sensor your car supports, a trend chart, alerts for coolant temperature and voltage, and trip recording to CSV.':
+        'Прилади для кожного датчика, який підтримує ваше авто, графік трендів, сповіщення про температуру охолоджувальної рідини й напругу та запис поїздок у CSV.',
+    'Service': 'Обслуговування',
+    'Battery test and maintenance log': 'Тест акумулятора й журнал обслуговування',
+    'Battery and charging test, a maintenance log, scan history and a PDF report you can share with your workshop.':
+        'Тест акумулятора й зарядки, журнал обслуговування, історія сканувань і PDF-звіт, яким можна поділитися з СТО.',
+    'Safety': 'Безпека',
+    'Read-only first': 'Спершу лише читання',
+    'The app starts read-only and blocks every command it doesn\'t know. The only write is Clear Codes, and only when the car is stopped, the engine is off and the battery is above 12 V, after you confirm.':
+        'Застосунок запускається в режимі лише читання й блокує кожну незнайому команду. Єдиний запис — очищення кодів, і лише коли авто стоїть, двигун вимкнено, а напруга акумулятора вища за 12 В, після вашого підтвердження.',
+    'Stays on your iPhone': 'Залишається на вашому iPhone',
+    'No accounts, ads, analytics or cloud. The app talks only to your adapter. History and logs stay on the device and leave it only when you share a file.':
+        'Без акаунтів, реклами, аналітики й хмари. Застосунок спілкується лише з вашим адаптером. Історія й журнали лишаються на пристрої і залишають його, тільки коли ви ділитеся файлом.',
+    'Adapter': 'Адаптер',
+    'Made for vLinker': 'Створено для vLinker',
+    'Built and tested with a Vgate vLinker adapter over Bluetooth LE or WiFi, on a 2024 Fiat 500X 1.4 MultiAir. Other ELM327-compatible adapters and cars may work for standard OBD-II data. No adapter yet? Try the demo inside the app.':
+        'Розроблено й перевірено з адаптером Vgate vLinker через Bluetooth LE або Wi-Fi на Fiat 500X 1.4 MultiAir 2024 року. Інші ELM327-сумісні адаптери й авто можуть працювати зі стандартними даними OBD-II. Ще немає адаптера? Спробуйте демо в застосунку.',
+    '. I usually reply within a few days. The user guide is also inside the app under Service, User Guide.':
+        '. Зазвичай відповідаю протягом кількох днів. Посібник користувача є й у самому застосунку: «Обслуговування» → «Посібник користувача».',
+    'Fiat is a trademark of its owner. Torqline is an independent app and is not affiliated with or endorsed by Fiat, Stellantis or Vgate.':
+        'Fiat — торговельна марка її власника. Torqline — незалежний застосунок, не пов’язаний із Fiat, Stellantis чи Vgate і не схвалений ними.'
 });
