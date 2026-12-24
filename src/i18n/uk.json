@@ -269,5 +269,22 @@
   "Torqline on iPhone: a round car health dial with 3 fault codes, green and orange segments for each system": "Torqline на iPhone: круглий циферблат стану авто з 3 кодами помилок і зеленими та помаранчевими сегментами для кожної системи",
   "No accounts, ads, analytics or cloud. The app itself talks only to your adapter. Web links open only when you tap them and never contain your VIN. History and logs stay on the device and leave it only when you share a file.": "Без акаунтів, реклами, аналітики й хмари. Сам застосунок спілкується лише з вашим адаптером. Вебпосилання відкриваються, тільки коли ви їх торкаєтеся, і ніколи не містять VIN. Історія й журнали лишаються на пристрої і залишають його, тільки коли ви ділитеся файлом.",
   "Read fault codes, watch live engine data and test your battery with a vLinker OBD-II adapter. Read-only first, private by design.": "Читайте коди помилок, стежте за живими даними двигуна й перевіряйте акумулятор через адаптер vLinker OBD-II. Спершу лише читання, приватність за задумом.",
-  "Back to top": "Нагору"
+  "Back to top": "Нагору",
+  "Kyiv": "Київ",
+  "Eiffel Tower": "Ейфелева вежа",
+  "Rio de Janeiro": "Ріо-де-Жанейро",
+  "Coordinates": "Координати",
+  "Decimal degrees or degrees, minutes and seconds.": "Десяткові градуси або градуси, мінути й секунди.",
+  "Enter latitude and longitude, for example 50.4501, 30.5234.": "Введіть широту й довготу, наприклад 50.4501, 30.5234.",
+  "Use my location": "Моє місцезнаходження",
+  "Finding your location…": "Визначаю місцезнаходження…",
+  "Your location is not available. Check that your browser may use it.": "Місцезнаходження недоступне. Перевірте, чи браузер має до нього доступ.",
+  "Decimal": "Десятковий",
+  "Copy": "Копіювати",
+  "Copied": "Скопійовано",
+  "Could not copy. Select the text instead.": "Не вдалося скопіювати. Виділіть текст вручну.",
+  "Not available near the poles": "Біля полюсів недоступно",
+  "Try it": "Спробуйте",
+  "One place, four formats.": "Одне місце, чотири формати.",
+  "The same conversion as in the app, right here. Everything is calculated in your browser, and this page does not send your location anywhere.": "Те саме перетворення, що й у застосунку, просто тут. Усе обчислюється у вашому браузері, і ця сторінка нікуди не надсилає ваше місцезнаходження."
 }

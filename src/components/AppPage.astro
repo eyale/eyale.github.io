@@ -2,6 +2,7 @@
 import type { App, Card } from '../content/apps.ts';
 import { href, translator, type Lang } from '../i18n/index.ts';
 import Base from '../layouts/Base.astro';
+import CoordsDemo from './CoordsDemo.astro';
 
 interface Props { lang: Lang; slug: string; app: App }
 const { lang, slug, app } = Astro.props;
@@ -38,6 +39,8 @@ const external = (url: string) => (url.startsWith('http') ? { target: '_blank', 
         </div>
       </div>
     </section>
+
+    {app.demo === 'coordinates' && <CoordsDemo lang={lang} />}
 
     {sections.map((section) => (
       <section id={section.support ? 'support' : undefined} class="apple-section">

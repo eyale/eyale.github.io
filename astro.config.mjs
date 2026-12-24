@@ -1,7 +1,9 @@
+import react from '@astrojs/react';
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
   site: 'https://eyale.github.io',
+  integrations: [react()],
   // Keeps the public URLs: /pages/coords.html, /uk/index.html
   build: { format: 'preserve' },
   // Astro 7 defaults to 'jsx', which drops spaces between inline elements

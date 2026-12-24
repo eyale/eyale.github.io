@@ -8,11 +8,18 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "test:unit": "node --test tests/i18n.test.ts tests/head.test.ts",
+    "test:unit": "node --test tests/i18n.test.ts tests/head.test.ts tests/coordinates.test.ts",
     "test:site": "node --test tests/site.test.ts",
     "ci": "npm run test:unit && npm run build && npm run test:site"
   },
   "dependencies": {
-    "astro": "^7.5.3"
+    "@astrojs/react": "^7.1.11",
+    "astro": "^7.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0"
   }
 }

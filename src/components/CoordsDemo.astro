@@ -1,0 +1,35 @@
+---
+import { translator, type Lang } from '../i18n/index.ts';
+import CoordinateConverter from './CoordinateConverter.tsx';
+
+interface Props { lang: Lang }
+const t = translator(Astro.props.lang);
+const places = [
+  { name: t('Kyiv'), position: { latitude: 50.4501, longitude: 30.5234 } },
+  { name: t('Eiffel Tower'), position: { latitude: 48.85837, longitude: 2.294481 } },
+  { name: t('Rio de Janeiro'), position: { latitude: -22.951916, longitude: -43.210487 } },
+];
+const texts = {
+  input: t('Coordinates'),
+  hint: t('Decimal degrees or degrees, minutes and seconds.'),
+  invalid: t('Enter latitude and longitude, for example 50.4501, 30.5234.'),
+  locate: t('Use my location'),
+  locating: t('Finding your location…'),
+  denied: t('Your location is not available. Check that your browser may use it.'),
+  decimal: t('Decimal'),
+  copy: t('Copy'),
+  copied: t('Copied'),
+  copyFailed: t('Could not copy. Select the text instead.'),
+  outOfRange: t('Not available near the poles'),
+};
+---
+<section id="converter" class="apple-section">
+  <div class="container">
+    <p class="eyebrow">{t('Try it')}</p>
+    <h2 class="section-heading">{t('One place, four formats.')}</h2>
+    <p class="section-copy">{t('The same conversion as in the app, right here. Everything is calculated in your browser, and this page does not send your location anywhere.')}</p>
+    <div style="margin-top: 1.5rem">
+      <CoordinateConverter client:visible={{ rootMargin: '600px' }} texts={texts} places={places} />
+    </div>
+  </div>
+</section>
