@@ -13,6 +13,13 @@
     "ci": "npm run test:unit && npm run build && npm run test:site"
   },
   "dependencies": {
-    "astro": "^7.5.3"
+    "@astrojs/react": "^7.1.11",
+    "astro": "^7.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0"
   }
 }

@@ -25,6 +25,8 @@ export interface App {
     frameMaxWidth?: number;
     note?: string;
   };
+  /** Interactive section shown right after the hero; see AppPage.astro. */
+  demo?: 'coordinates';
   sections: Section[];
 }
 

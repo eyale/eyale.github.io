@@ -2102,3 +2102,110 @@ body.apple-page {
   opacity: 1;
   transform: none;
 }
+
+/* Coordinate converter on the Coords page */
+.converter-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--apple-text);
+  font-weight: 600;
+}
+
+.converter-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--apple-muted);
+  border-radius: 14px;
+  background: var(--apple-surface-solid);
+  color: var(--apple-text);
+  font: 500 17px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.converter-message {
+  margin: 0.5rem 0 0;
+  color: var(--apple-muted);
+  font-size: 14px;
+}
+
+.converter-message.is-error {
+  color: var(--apple-text);
+  font-weight: 600;
+}
+
+.converter-places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.converter button {
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 1px solid var(--apple-chip-line);
+  border-radius: var(--apple-radius-sm);
+  background: var(--apple-chip);
+  color: var(--apple-text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.converter button:hover:not(:disabled) {
+  border-color: var(--apple-chip-line-hover);
+  background: var(--apple-chip-hover);
+}
+
+.converter button:disabled {
+  opacity: 0.5;
+}
+
+.converter-input:focus-visible,
+.converter button:focus-visible {
+  outline: 2px solid var(--apple-blue);
+  outline-offset: 2px;
+}
+
+.converter-results {
+  margin: 0;
+}
+
+.converter-results > div {
+  display: grid;
+  grid-template-columns: 7rem 1fr auto;
+  gap: 0.25rem 1rem;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--apple-line);
+}
+
+.converter-results dt {
+  color: var(--apple-muted);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.converter-results dd {
+  margin: 0;
+  color: var(--apple-text);
+  font: 500 16px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 575.98px) {
+  .converter-results > div {
+    grid-template-columns: 1fr auto;
+  }
+
+  .converter-results dt {
+    grid-column: 1 / -1;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -47,3 +47,10 @@ test('internal links, images and anchors resolve', () => {
 test('legacy libraries are gone', () => {
   for (const page of all) assert.doesNotMatch(read(page), /jquery|bootstrap|fontawesome/i, page);
 });
+
+test('React loads only on the page with the converter', () => {
+  for (const page of all) {
+    assert.equal(read(page).includes('<astro-island'), page.endsWith('pages/coords.html'), page);
+  }
+  assert.ok(read('pages/coords.html').includes('36U UA 24182 91607'), 'converter is readable without JavaScript');
+});
