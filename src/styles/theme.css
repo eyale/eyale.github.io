@@ -11732,8 +11732,8 @@ a:hover {
   padding: 0.9rem 1.2rem;
   border: 1px solid var(--apple-line);
   background: var(--apple-glass);
-  backdrop-filter: saturate(180%) blur(24px);
   -webkit-backdrop-filter: saturate(180%) blur(24px);
+  backdrop-filter: saturate(180%) blur(24px);
   border-radius: var(--apple-radius-sm);
   box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
 }
@@ -11959,8 +11959,8 @@ a:hover {
   border: 1px solid var(--apple-line);
   border-radius: var(--apple-radius-lg);
   background: var(--apple-surface);
-  backdrop-filter: saturate(180%) blur(20px);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
   box-shadow: var(--apple-shadow);
 }
 
@@ -12736,7 +12736,7 @@ body.apple-page {
   background: var(--apple-chip);
 }
 
-.lang-switch button {
+.lang-switch a {
   min-width: 44px;
   height: 36px;
   padding: 0 0.6rem;
@@ -12751,21 +12751,62 @@ body.apple-page {
   transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 
-.lang-switch button:hover {
+.lang-switch a:hover {
   color: var(--apple-text);
 }
 
-.lang-switch button:focus-visible {
+.lang-switch a:focus-visible {
   outline: 2px solid var(--apple-blue);
   outline-offset: 1px;
 }
 
-.lang-switch button[aria-pressed="true"] {
+.lang-switch a[aria-current="true"] {
   background: var(--apple-surface-solid);
   color: var(--apple-text);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
-.lang-switch button:active {
+.lang-switch a:active {
   transform: scale(0.94);
+}
+
+/* ===== Astro site additions ===== */
+.lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.fine-print {
+  margin-top: 1rem;
+  font-size: 13px;
+}
+
+#topcontrol {
+  position: fixed;
+  right: 5px;
+  bottom: 5px;
+  padding: 0;
+  border: 0;
+}
+
+#topcontrol[hidden] {
+  display: none;
+}
+
+.policy p,
+.policy li {
+  font-size: 15px;
+}
+
+.policy h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.policy ul {
+  padding-left: 1.25rem;
 }

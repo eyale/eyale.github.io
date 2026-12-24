@@ -1,0 +1,13 @@
+---
+import home from '../content/home.json';
+import type { Lang } from '../i18n/index.ts';
+import Base from '../layouts/Base.astro';
+import HomeMain from './HomeMain.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const cta = { label: 'Download CV', href: '/CV_AntonHoncharov.pdf', download: 'CV_AntonHoncharov.pdf', primary: true };
+---
+<Base lang={lang} path="/" title={home.title} description={home.description} cta={cta}>
+  <HomeMain lang={lang} />
+</Base>

@@ -1,0 +1,8 @@
+---
+import HomePage from '../../components/HomePage.astro';
+import { localizedParams } from '../../i18n/index.ts';
+
+export const getStaticPaths = () => localizedParams;
+const { lang } = Astro.props;
+---
+<HomePage lang={lang} />
