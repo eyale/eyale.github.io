@@ -136,8 +136,8 @@ window.I18N_UK = {
         'Точне місцезнаходження з точністю до метра в десяткових градусах, DMS, UTM або MGRS — скопіюйте, надішліть чи відкрийте на карті. Тепер і на Apple Watch.',
     'Coords icon': 'Іконка Coords',
     'iPad App for Kids': 'Застосунок для дітей на iPad',
-    'A calm, private creative studio for little ones on iPad: coloring, tracing letters and numbers, mazes and games.':
-        'Спокійна та приватна творча студія для малечі на iPad: розмальовки, прописи літер і цифр, лабіринти та ігри.',
+    'A calm, private creative studio for little ones on iPad: coloring, color by number, tracing letters and numbers, mazes and games.':
+        'Спокійна та приватна творча студія для малечі на iPad: розмальовки, розмальовки за номерами, прописи літер і цифр, лабіринти та ігри.',
     'Barvynka Studio icon': 'Іконка Barvynka Studio',
     'Always happy to talk mobile, product engineering, and side projects.':
         'Завжди радий поговорити про мобільну й продуктову розробку та власні проєкти.',
@@ -147,31 +147,35 @@ window.I18N_UK = {
 Object.assign(window.I18N_UK, {
     /* ---- Barvynka Studio ---- */
     'Barvynka Studio | Anton Honcharov': 'Barvynka Studio | Антон Гончаров',
-    'Barvynka Studio, a calm creative studio for children 5 and under on iPad: coloring, tracing, mazes and games, by Anton Honcharov.':
-        'Barvynka Studio — спокійна творча студія для дітей до 5 років на iPad: розмальовки, прописи, лабіринти та ігри від Антона Гончарова.',
+    'Barvynka Studio, a calm creative studio for children 5 and under on iPad: coloring, color by number, tracing, mazes and games, by Anton Honcharov.':
+        'Barvynka Studio — спокійна творча студія для дітей до 5 років на iPad: розмальовки, розмальовки за номерами, прописи, лабіринти та ігри від Антона Гончарова.',
     'iPad app for kids 5 and under': 'Застосунок на iPad для дітей до 5 років',
     'Barvynka Studio: a calm creative studio for little ones.': 'Barvynka Studio: спокійна творча студія для малечі.',
-    'Coloring, letter and number tracing, shapes, mazes, ABC and 123 cards, and tic-tac-toe, made for iPad and Apple Pencil. Free, with no ads, no in-app purchases, no accounts and no internet needed.':
-        'Розмальовки, прописи літер і цифр, фігури, лабіринти, картки ABC і 123 та хрестики-нулики для iPad і Apple Pencil. Безкоштовно, без реклами, без вбудованих покупок, без акаунтів і без інтернету.',
+    'Coloring, color by number, letter and number tracing, shapes, mazes, ABC and 123 cards, and tic-tac-toe, made for iPad and Apple Pencil. Free, with no ads, no in-app purchases, no accounts and no internet needed.':
+        'Розмальовки, розмальовки за номерами, прописи літер і цифр, фігури, лабіринти, картки ABC і 123 та хрестики-нулики для iPad і Apple Pencil. Безкоштовно, без реклами, без вбудованих покупок, без акаунтів і без інтернету.',
     'Download Barvynka Studio on the App Store': 'Завантажити Barvynka Studio в App Store',
     'Barvynka Studio on iPad: a T-Rex coloring page with tools on the left and crayons on the right':
         'Barvynka Studio на iPad: розмальовка з тиранозавром, інструменти ліворуч, олівці праворуч',
-    'New in 1.7': 'Нове в 1.7',
-    'Write letters and numbers': 'Пишемо літери та цифри',
-    'Trace big letters and the numbers 0 to 10 with a finger or Apple Pencil, in English, Hebrew, Ukrainian or Ukrainian in Latin letters. A glowing star shows where to go next, an arrow shows which way, and every finished letter bounces to life and is spoken aloud.':
-        'Обводь великі літери та цифри від 0 до 10 пальцем або Apple Pencil — англійською, івритом, українською чи українською латинкою. Сяйлива зірочка підказує, куди далі, стрілка — в який бік, а кожна готова літера оживає й промовляється вголос.',
+    'New in 1.9': 'Нове в 1.9',
+    'Color by number': 'Розмальовки за номерами',
+    'Match each number to its color. Little ones see colored dots, bigger kids see digits, and a number fades away when its area is right.':
+        'Добирай до кожного номера свій колір. Малюки бачать кольорові крапки, старші діти — цифри, а номер зникає, коли ділянку зафарбовано правильно.',
+    'Writing': 'Письмо',
+    'Write letters, numbers and shapes': 'Пишемо літери, цифри та фігури',
+    'Trace big and small letters, handwriting (cursive) letters, the numbers 0 to 10 and 12 shapes with a finger or Apple Pencil, in English, Hebrew, Ukrainian or Ukrainian in Latin letters. A glowing star shows where to go next, an arrow shows which way, and every finished letter bounces to life and is spoken aloud.':
+        'Обводь великі й малі літери, рукописні літери, цифри від 0 до 10 і 12 фігур пальцем або Apple Pencil — англійською, івритом, українською чи українською латинкою. Сяйлива зірочка підказує, куди далі, стрілка — в який бік, а кожна готова літера оживає й промовляється вголос.',
     'Little and Big mode': 'Малий і Великий режими',
     'Grows with your child': 'Росте разом із дитиною',
-    'Little mode is wide and forgiving for the youngest. Big mode is tighter, adds lowercase letters and a bigger maze.':
-        'Малий режим широкий і поблажливий для наймолодших. Великий — точніший, додає малі літери та більший лабіринт.',
+    'Little mode is wide and forgiving for the youngest. Big mode is tighter, with a bigger maze and digits instead of dots in color by number.':
+        'Малий режим широкий і поблажливий для наймолодших. Великий — точніший, із більшим лабіринтом і цифрами замість крапок у розмальовках за номерами.',
     'Coloring': 'Розмальовки',
     'Crayons that feel real': 'Олівці, як справжні',
     'Tap a shape and it fills without leaking through the outlines. Or draw with Apple Pencil or a finger: crayon with paper grain, pressure and tilt shading, marker, glitter and eraser in three sizes. A resting palm never erases the drawing.':
         'Торкнися фігури — і вона заллється кольором, не виходячи за контури. Або малюй Apple Pencil чи пальцем: олівець із текстурою паперу, що реагує на натиск і нахил, маркер, блискітки та гумка трьох розмірів. Долоня, що лежить на екрані, ніколи не стирає малюнок.',
     'Pages': 'Сторінки',
-    '100+ pages to color': 'Понад 100 сторінок для розмальовування',
-    'Dinosaurs, castles, princesses and cars, Hanukkah and New Year, every letter A to Z and the digits 0 to 9.':
-        'Динозаври, замки, принцеси й машинки, Ханука й Новий рік, кожна літера від A до Z і цифри від 0 до 9.',
+    '260+ pages to color': 'Понад 260 сторінок для розмальовування',
+    'At least 20 pages in every category: dinosaurs, castles, princesses, cars, Christmas, Hanukkah, New Year, Rescue Pups, Toy Box Friends and Little Bots, every letter A to Z and the numbers 0 to 18. Pages for ages 2-3 have one big picture and thick lines; pages for ages 4-5 have more detail.':
+        'Щонайменше 20 сторінок у кожній категорії: динозаври, замки, принцеси, машинки, Різдво, Ханука, Новий рік, цуценята-рятівники, друзі з коробки іграшок і маленькі роботи, кожна літера від A до Z і числа від 0 до 18. Сторінки для 2–3 років мають один великий малюнок і товсті лінії, а для 4–5 років — більше деталей.',
     'Play and learn': 'Граємо й навчаємося',
     'Shapes, mazes and cards': 'Фігури, лабіринти й картки',
     'Drag shapes onto 50 animals or match numbers to dots, help Dini through a maze to collect puzzle pieces, and flip ABC and 123 cards with pictures and spoken words.':
@@ -194,8 +198,8 @@ Object.assign(window.I18N_UK, {
         'Без реклами, вбудованих покупок, акаунтів, аналітики та сторонніх SDK. Застосунок повністю працює офлайн і не має жодних посилань в інтернет.',
     'Grown-ups': 'Для дорослих',
     'Grown-up gate and play time': 'Батьківський захист і час гри',
-    'Settings and deleting are locked behind a multiplication question written in words. Set play time per session or per day; when it is up, art is saved and Dini suggests a break.':
-        'Налаштування й видалення захищені запитанням на множення, записаним словами. Задайте час гри на сеанс або на день: коли він мине, малюнки збережуться, а Діні запропонує перерву.',
+    'Changing play time, deleting and making pages from photos are locked behind a multiplication question written in words. Set play time per session or per day; when it is up, art is saved and Dini suggests a break.':
+        'Зміна часу гри, видалення та створення розмальовок із фото захищені запитанням на множення, записаним словами. Задайте час гри на сеанс або на день: коли він мине, малюнки збережуться, а Діні запропонує перерву.',
     'Questions or feedback?': 'Запитання чи відгуки?',
     'Write to': 'Пишіть на',
     '. I usually reply within a few days.': '. Зазвичай відповідаю протягом кількох днів.',
