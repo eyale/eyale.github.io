@@ -9,13 +9,18 @@ on:
 permissions:
   contents: read
 
+# One run at a time per ref, so an older build cannot deploy after a newer one.
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       # Installs, tests, builds and uploads dist
-      - uses: withastro/action@v6
+      - uses: withastro/action@a8b97df764791eb61fbf3338ef713b0e61ae05c5 # v6
         with:
           node-version: 24
           build-cmd: npm run ci
@@ -27,8 +32,6 @@ jobs:
     permissions:
       pages: write
       id-token: write
-    concurrency:
-      group: pages
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

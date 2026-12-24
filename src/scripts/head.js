@@ -19,9 +19,11 @@
   if (!root.hasAttribute('data-localized')) return;
   var here = root.getAttribute('lang');
   var url = new URL(location.href);
-  var asked = asks[(url.searchParams.get('lang') || '').toLowerCase()];
+  var own = Object.prototype.hasOwnProperty;
+  var key = (url.searchParams.get('lang') || '').toLowerCase();
+  var asked = own.call(asks, key) ? asks[key] : null;
   var want = asked || (here === 'en' ? read('lang') : here);
-  if (!Object.prototype.hasOwnProperty.call(prefixes, want)) want = 'en';
+  if (!own.call(prefixes, want)) want = 'en';
   save('lang', want);
   var given = url.searchParams.has('lang');
   url.searchParams.delete('lang');

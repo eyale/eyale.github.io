@@ -37,7 +37,11 @@ const bySlug = <T>(files: Record<string, T>) => Object.entries(files).map(([path
 export const apps = bySlug(import.meta.glob<App>('./apps/*.json', { eager: true, import: 'default' }));
 
 const bodies = import.meta.glob<string>('./policies/*.html', { eager: true, query: '?raw', import: 'default' });
-export const policies = bySlug(import.meta.glob<Policy>('./policies/*.json', { eager: true, import: 'default' }))
+const meta = import.meta.glob<Policy>('./policies/*.json', { eager: true, import: 'default' });
+for (const path in bodies) {
+  if (!(path.replace(/html$/, 'json') in meta)) throw new Error(`Missing src/content/policies/${slug(path)}.json for ${slug(path)}.html`);
+}
+export const policies = bySlug(meta)
   .map(({ slug, data }) => {
     const body = bodies[`./policies/${slug}.html`];
     if (body === undefined) throw new Error(`Missing src/content/policies/${slug}.html for ${slug}.json`);

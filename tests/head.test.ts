@@ -98,3 +98,10 @@ test('cleaning the address never points at another host', () => {
     assert.equal(new URL(cleaned, 'https://site.test').origin, 'https://site.test', `${address} -> ${cleaned}`);
   }
 });
+
+test('an inherited object property is not a requested language', () => {
+  for (const name of ['constructor', 'toString', '__proto__']) {
+    assert.equal(visit(`/uk/?lang=${name}`, 'uk').redirect, null, name);
+    assert.equal(visit(`/?lang=${name}`, 'en', { lang: 'uk' }).redirect, '/uk/', name);
+  }
+});
