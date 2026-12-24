@@ -27,6 +27,8 @@ test('old ?lang= links go to the localized page', () => {
   assert.equal(visit('/pages/coords.html?lang=uk', 'en').redirect, '/uk/pages/coords.html');
   assert.equal(visit('/?lang=uk-latn#apps', 'en').redirect, '/uk-latn/#apps');
   assert.equal(visit('/uk-latn/pages/coords.html?lang=en', 'uk-Latn').redirect, '/pages/coords.html');
+  assert.equal(visit('/?lang=uk', 'en').store.lang, 'uk');
+  assert.equal(visit('/uk-latn/pages/coords.html?lang=en', 'uk-Latn').store.lang, 'en');
 });
 
 test('a stored language is applied on English pages', () => {
