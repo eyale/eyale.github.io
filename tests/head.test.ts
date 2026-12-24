@@ -69,3 +69,32 @@ test('marks a page reached through a view transition', () => {
   assert.deepEqual(visit('/', 'en').reveal(null), []);
   assert.deepEqual(visit('/pages/privacy-policy.html', 'en', {}, false).reveal({}), ['from-page']);
 });
+
+// GitHub Pages decodes %2f and normalises, so these paths serve real pages. Neither navigating
+// nor rewriting the address may resolve to another host.
+const tail = 'evil.example/..%2fpages/coords.html';
+
+test('a redirect never leaves the site', () => {
+  for (const [address, lang] of [
+    [`/uk//${tail}?lang=en`, 'uk'],
+    [`//${tail}?lang=en`, 'uk'],
+    [`//${tail}?lang=uk`, 'en'],
+    [`/uk//${tail}?lang=uk`, 'en'],
+    [`/uk-latn//${tail}?lang=en`, 'uk-Latn'],
+    [`/uk///${tail}?lang=en`, 'uk'],
+    [`/uk/\\${tail}?lang=en`, 'uk'],
+  ]) {
+    const { redirect } = visit(address, lang);
+    assert.ok(redirect, address);
+    assert.equal(new URL(redirect, 'https://site.test').origin, 'https://site.test', `${address} -> ${redirect}`);
+  }
+});
+
+test('cleaning the address never points at another host', () => {
+  for (const [address, lang] of [[`//${tail}?lang=en`, 'en'], [`///${tail}?lang=uk`, 'uk'], [`/\\${tail}?lang=en`, 'en']]) {
+    const { cleaned } = visit(address, lang);
+    assert.ok(cleaned, address);
+    // replaceState throws SecurityError in a browser for a URL on another origin.
+    assert.equal(new URL(cleaned, 'https://site.test').origin, 'https://site.test', `${address} -> ${cleaned}`);
+  }
+});

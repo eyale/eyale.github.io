@@ -26,6 +26,7 @@
   var given = url.searchParams.has('lang');
   url.searchParams.delete('lang');
   var rest = url.search + url.hash;
-  if (want !== here) location.replace(prefixes[want] + url.pathname.replace(/^\/uk(-latn)?(?=\/)/, '') + rest);
-  else if (given) history.replaceState(history.state, '', url.pathname + rest);
+  // A path starting with // would be read as another host, so both writes below start with one slash.
+  if (want !== here) location.replace(prefixes[want] + '/' + url.pathname.replace(/^\/+(uk(-latn)?(?=\/))?\/*/, '') + rest);
+  else if (given) history.replaceState(history.state, '', url.pathname.replace(/^\/+/, '/') + rest);
 })();
