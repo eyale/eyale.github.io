@@ -38,4 +38,8 @@ export const apps = bySlug(import.meta.glob<App>('./apps/*.json', { eager: true,
 
 const bodies = import.meta.glob<string>('./policies/*.html', { eager: true, query: '?raw', import: 'default' });
 export const policies = bySlug(import.meta.glob<Policy>('./policies/*.json', { eager: true, import: 'default' }))
-  .map(({ slug, data }) => ({ ...data, body: bodies[`./policies/${slug}.html`] }));
+  .map(({ slug, data }) => {
+    const body = bodies[`./policies/${slug}.html`];
+    if (body === undefined) throw new Error(`Missing src/content/policies/${slug}.html for ${slug}.json`);
+    return { ...data, body };
+  });

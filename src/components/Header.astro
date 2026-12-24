@@ -24,7 +24,7 @@ const home = href(lang, '/');
         {localized && (
           <div class="lang-switch" role="group" aria-label={t('Language')}>
             {LANGS.map((l) => (
-              <a href={href(l.code, path) + (l.code === 'en' ? '?lang=en' : '')} lang={l.code} hreflang={l.code} title={l.name} data-lang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.label}</a>
+              <a href={href(l.code, path) + (l.code === 'en' ? '?lang=en' : '')} lang={l.code} hreflang={l.code} title={l.name} aria-current={l.code === lang ? 'true' : undefined}>{l.label}</a>
             ))}
           </div>
         )}

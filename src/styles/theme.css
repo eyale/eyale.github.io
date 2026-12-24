@@ -12792,7 +12792,7 @@ body.apple-page {
 }
 
 #topcontrol[hidden] {
-  display: inline-block;
+  display: inline-block !important;
   opacity: 0;
   visibility: hidden;
 }
