@@ -2150,12 +2150,13 @@ body.apple-page {
   font-weight: 500;
 }
 
-.converter button:hover:not(:disabled) {
+.converter button:hover:not(:disabled, [aria-disabled='true']) {
   border-color: var(--apple-chip-line-hover);
   background: var(--apple-chip-hover);
 }
 
-.converter button:disabled {
+.converter button:disabled,
+.converter button[aria-disabled='true'] {
   opacity: 0.5;
 }
 

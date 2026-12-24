@@ -32,6 +32,7 @@ function readAngles(text: string): [Angle | null, Angle | null] | null {
 function parsePair(text: string): Position | null {
   let [first, second] = readAngles(text) ?? [null, null];
   if (!first || !second) return null;
+  if (!first.axis !== !second.axis) return null; // "50 27 N" is one latitude, not a pair
   if (first.axis && first.axis === second.axis) return null;
   if (first.axis === 'longitude' || second.axis === 'latitude') [first, second] = [second, first];
   if (Math.abs(first.value) > 90 || Math.abs(second.value) > 180) return null;
@@ -40,12 +41,13 @@ function parsePair(text: string): Position | null {
 
 /** Reads decimal degrees or degrees-minutes-seconds, latitude first unless N/S/E/W say otherwise. */
 export function parsePosition(input: string): Position | null {
-  const text = input.toUpperCase()
+  // Single spaces only: long runs would make the patterns above backtrack for seconds
+  const text = input.trim().replace(/\s+/g, ' ').toUpperCase()
     .replace(/[−–]/g, '-')
     .replace(/º/g, '°')
     .replace(/''|[″“”]/g, '"')
     .replace(/[′‘’]/g, "'");
   // "50,4501 30,5234": try the comma as a decimal mark first, then as a separator ("48,2")
-  const decimalComma = text.includes('.') ? null : parsePair(text.replace(/(\d),(\d)/g, '$1.$2'));
+  const decimalComma = text.includes('.') ? null : parsePair(text.replace(/(\d),(?=\d)/g, '$1.'));
   return decimalComma ?? parsePair(text);
 }

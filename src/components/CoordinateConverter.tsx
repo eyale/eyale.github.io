@@ -13,6 +13,7 @@ export interface ConverterTexts {
   decimal: string;
   copy: string;
   copied: string;
+  copyFailed: string;
   outOfRange: string;
 }
 
@@ -21,7 +22,8 @@ interface Props { texts: ConverterTexts; places: { name: string; position: Posit
 export default function CoordinateConverter({ texts, places }: Props) {
   const [text, setText] = useState(() => formatDecimal(places[0].position));
   const [locating, setLocating] = useState(false);
-  const [denied, setDenied] = useState(false);
+  const [problem, setProblem] = useState<string | null>(null);
+  const [announcement, setAnnouncement] = useState(''); // for screen readers
   const [copied, setCopied] = useState<string | null>(null);
   const request = useRef(0);
 
@@ -33,23 +35,31 @@ export default function CoordinateConverter({ texts, places }: Props) {
 
   const position = parsePosition(text);
   const invalid = !position && text.trim() !== '';
+  const message = problem ?? (locating ? texts.locating : invalid ? texts.invalid : texts.hint);
 
   function show(next: string) {
     request.current += 1; // a location that arrives later must not overwrite this
     setLocating(false);
-    setDenied(false);
+    setProblem(null);
     setCopied(null);
+    setAnnouncement('');
     setText(next);
   }
 
+  function goTo(place: Position) {
+    show(formatDecimal(place));
+    setAnnouncement(formatDecimal(place));
+  }
+
   function locate() {
+    if (locating) return;
     const id = ++request.current;
-    setDenied(false);
-    if (!navigator.geolocation) { setDenied(true); return; }
+    setProblem(null);
+    if (!navigator.geolocation) { setProblem(texts.denied); return; }
     setLocating(true);
     navigator.geolocation.getCurrentPosition(
-      ({ coords }) => { if (id === request.current) show(formatDecimal(coords)); },
-      () => { if (id === request.current) { setLocating(false); setDenied(true); } },
+      ({ coords }) => { if (id === request.current) goTo(coords); },
+      () => { if (id === request.current) { setLocating(false); setProblem(texts.denied); } },
       { enableHighAccuracy: true, timeout: 15000 },
     );
   }
@@ -57,8 +67,13 @@ export default function CoordinateConverter({ texts, places }: Props) {
   async function copy(name: string, value: string) {
     try {
       await navigator.clipboard.writeText(value);
+      setProblem(null);
       setCopied(name);
-    } catch { /* clipboard blocked: the text can still be selected */ }
+      setAnnouncement(`${texts.copied}: ${name}`);
+    } catch {
+      setCopied(null);
+      setProblem(texts.copyFailed);
+    }
   }
 
   const results: [string, string | null][] = [
@@ -82,15 +97,15 @@ export default function CoordinateConverter({ texts, places }: Props) {
         autoCapitalize="off"
         spellCheck={false}
       />
-      <p id="converter-message" className={invalid || denied ? 'converter-message is-error' : 'converter-message'} role="status">
-        {invalid ? texts.invalid : denied ? texts.denied : texts.hint}
+      <p id="converter-message" className={problem || (invalid && !locating) ? 'converter-message is-error' : 'converter-message'} role="status">
+        {message}
       </p>
 
       <div className="converter-places">
         {places.map(({ name, position: place }) => (
-          <button key={name} type="button" onClick={() => show(formatDecimal(place))}>{name}</button>
+          <button key={name} type="button" onClick={() => goTo(place)}>{name}</button>
         ))}
-        <button type="button" onClick={locate} disabled={locating}>{locating ? texts.locating : texts.locate}</button>
+        <button type="button" onClick={locate} aria-disabled={locating}>{texts.locate}</button>
       </div>
 
       <dl className="converter-results">
@@ -104,7 +119,7 @@ export default function CoordinateConverter({ texts, places }: Props) {
           </div>
         ))}
       </dl>
-      <p className="sr-only" role="status">{copied ? `${texts.copied}: ${copied}` : ''}</p>
+      <p className="sr-only" role="status">{announcement}</p>
     </div>
   );
 }

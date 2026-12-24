@@ -30,6 +30,8 @@ test('reads the formats people paste', () => {
   ]) assert.deepEqual(parsePosition(text), eiffel, text);
   assert.deepEqual(parsePosition('-22.951916, -43.210487'), { latitude: -22.951916, longitude: -43.210487 });
   assert.deepEqual(parsePosition('−22.951916, −43.210487'), { latitude: -22.951916, longitude: -43.210487 });
+  assert.deepEqual(parsePosition('–22.951916, –43.210487'), { latitude: -22.951916, longitude: -43.210487 });
+  assert.deepEqual(parsePosition('50.4501º 30.5234º'), { latitude: 50.4501, longitude: 30.5234 });
   assert.deepEqual(parsePosition('48,2'), { latitude: 48, longitude: 2 });
 });
 
@@ -45,6 +47,15 @@ test('reads degrees, minutes and seconds', () => {
 test('rejects what is not a position', () => {
   for (const text of [
     '', 'Kyiv', '48.85', '4885', '91, 0', '0, 181', '48.85 N, 2.29 N', '-48.85 S, 2.29 E', `48°60' N 2°17' E`,
-    '50,4501,30,5234', '1, 2, 3', '1e5, 2', 'NaN, NaN', `48.5°30' N 2° E`,
+    '50,4501,30,5234', '1, 2, 3', '1,2,3', '48,5,10', '50 27 N', '50,30 N', '48.85 2.29 E', `48°30.5'10" N 2° E`, '1e5, 2', 'NaN, NaN', `48.5°30' N 2° E`,
   ]) assert.equal(parsePosition(text), null, text);
+});
+
+test('long pasted text is rejected quickly', () => {
+  const started = performance.now();
+  for (const gap of [' ', '\t', '\u00a0']) {
+    assert.equal(parsePosition(`1${gap.repeat(300)}x`), null);
+    assert.deepEqual(parsePosition(`1${gap.repeat(300)}2`), { latitude: 1, longitude: 2 });
+  }
+  assert.ok(performance.now() - started < 200);
 });

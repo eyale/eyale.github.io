@@ -282,8 +282,9 @@
   "Decimal": "Десятковий",
   "Copy": "Копіювати",
   "Copied": "Скопійовано",
-  "Not defined near the poles": "Біля полюсів не визначено",
+  "Could not copy. Select the text instead.": "Не вдалося скопіювати. Виділіть текст вручну.",
+  "Not available near the poles": "Біля полюсів недоступно",
   "Try it": "Спробуйте",
   "One place, four formats.": "Одне місце, чотири формати.",
-  "The same conversion as in the app, right here. Everything is calculated in your browser, and your location is not sent anywhere.": "Те саме перетворення, що й у застосунку, просто тут. Усе обчислюється у вашому браузері, і ваше місцезнаходження нікуди не надсилається."
+  "The same conversion as in the app, right here. Everything is calculated in your browser, and this page does not send your location anywhere.": "Те саме перетворення, що й у застосунку, просто тут. Усе обчислюється у вашому браузері, і ця сторінка нікуди не надсилає ваше місцезнаходження."
 }

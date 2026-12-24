@@ -19,16 +19,17 @@ const texts = {
   decimal: t('Decimal'),
   copy: t('Copy'),
   copied: t('Copied'),
-  outOfRange: t('Not defined near the poles'),
+  copyFailed: t('Could not copy. Select the text instead.'),
+  outOfRange: t('Not available near the poles'),
 };
 ---
 <section id="converter" class="apple-section">
   <div class="container">
     <p class="eyebrow">{t('Try it')}</p>
     <h2 class="section-heading">{t('One place, four formats.')}</h2>
-    <p class="section-copy">{t('The same conversion as in the app, right here. Everything is calculated in your browser, and your location is not sent anywhere.')}</p>
+    <p class="section-copy">{t('The same conversion as in the app, right here. Everything is calculated in your browser, and this page does not send your location anywhere.')}</p>
     <div style="margin-top: 1.5rem">
-      <CoordinateConverter client:visible texts={texts} places={places} />
+      <CoordinateConverter client:visible={{ rootMargin: '600px' }} texts={texts} places={places} />
     </div>
   </div>
 </section>
