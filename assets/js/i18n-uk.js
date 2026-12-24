@@ -136,8 +136,8 @@ window.I18N_UK = {
         'Точне місцезнаходження з точністю до метра в десяткових градусах, DMS, UTM або MGRS — скопіюйте, надішліть чи відкрийте на карті. Тепер і на Apple Watch.',
     'Coords icon': 'Іконка Coords',
     'iPad App for Kids': 'Застосунок для дітей на iPad',
-    'A calm, private creative studio for little ones on iPad: coloring, tracing letters and numbers, mazes and games.':
-        'Спокійна та приватна творча студія для малечі на iPad: розмальовки, прописи літер і цифр, лабіринти та ігри.',
+    'A calm, private creative studio for little ones on iPad: coloring, color by number, tracing letters and numbers, mazes and games.':
+        'Спокійна та приватна творча студія для малечі на iPad: розмальовки, розмальовки за номерами, прописи літер і цифр, лабіринти та ігри.',
     'Barvynka Studio icon': 'Іконка Barvynka Studio',
     'Always happy to talk mobile, product engineering, and side projects.':
         'Завжди радий поговорити про мобільну й продуктову розробку та власні проєкти.',
@@ -147,31 +147,35 @@ window.I18N_UK = {
 Object.assign(window.I18N_UK, {
     /* ---- Barvynka Studio ---- */
     'Barvynka Studio | Anton Honcharov': 'Barvynka Studio | Антон Гончаров',
-    'Barvynka Studio, a calm creative studio for children 5 and under on iPad: coloring, tracing, mazes and games, by Anton Honcharov.':
-        'Barvynka Studio — спокійна творча студія для дітей до 5 років на iPad: розмальовки, прописи, лабіринти та ігри від Антона Гончарова.',
+    'Barvynka Studio, a calm creative studio for children 5 and under on iPad: coloring, color by number, tracing, mazes and games, by Anton Honcharov.':
+        'Barvynka Studio — спокійна творча студія для дітей до 5 років на iPad: розмальовки, розмальовки за номерами, прописи, лабіринти та ігри від Антона Гончарова.',
     'iPad app for kids 5 and under': 'Застосунок на iPad для дітей до 5 років',
     'Barvynka Studio: a calm creative studio for little ones.': 'Barvynka Studio: спокійна творча студія для малечі.',
-    'Coloring, letter and number tracing, shapes, mazes, ABC and 123 cards, and tic-tac-toe, made for iPad and Apple Pencil. Free, with no ads, no in-app purchases, no accounts and no internet needed.':
-        'Розмальовки, прописи літер і цифр, фігури, лабіринти, картки ABC і 123 та хрестики-нулики для iPad і Apple Pencil. Безкоштовно, без реклами, без вбудованих покупок, без акаунтів і без інтернету.',
+    'Coloring, color by number, letter and number tracing, shapes, mazes, ABC and 123 cards, and tic-tac-toe, made for iPad and Apple Pencil. Free, with no ads, no in-app purchases, no accounts and no internet needed.':
+        'Розмальовки, розмальовки за номерами, прописи літер і цифр, фігури, лабіринти, картки ABC і 123 та хрестики-нулики для iPad і Apple Pencil. Безкоштовно, без реклами, без вбудованих покупок, без акаунтів і без інтернету.',
     'Download Barvynka Studio on the App Store': 'Завантажити Barvynka Studio в App Store',
     'Barvynka Studio on iPad: a T-Rex coloring page with tools on the left and crayons on the right':
         'Barvynka Studio на iPad: розмальовка з тиранозавром, інструменти ліворуч, олівці праворуч',
-    'New in 1.7': 'Нове в 1.7',
-    'Write letters and numbers': 'Пишемо літери та цифри',
-    'Trace big letters and the numbers 0 to 10 with a finger or Apple Pencil, in English, Hebrew, Ukrainian or Ukrainian in Latin letters. A glowing star shows where to go next, an arrow shows which way, and every finished letter bounces to life and is spoken aloud.':
-        'Обводь великі літери та цифри від 0 до 10 пальцем або Apple Pencil — англійською, івритом, українською чи українською латинкою. Сяйлива зірочка підказує, куди далі, стрілка — в який бік, а кожна готова літера оживає й промовляється вголос.',
+    'New in 1.9': 'Нове в 1.9',
+    'Color by number': 'Розмальовки за номерами',
+    'Match each number to its color. Little ones see colored dots, bigger kids see digits, and a number fades away when its area is right.':
+        'Добирай до кожного номера свій колір. Малюки бачать кольорові крапки, старші діти — цифри, а номер зникає, коли ділянку зафарбовано правильно.',
+    'Writing': 'Письмо',
+    'Write letters, numbers and shapes': 'Пишемо літери, цифри та фігури',
+    'Trace big and small letters, handwriting (cursive) letters, the numbers 0 to 10 and 12 shapes with a finger or Apple Pencil, in English, Hebrew, Ukrainian or Ukrainian in Latin letters. A glowing star shows where to go next, an arrow shows which way, and every finished letter bounces to life and is spoken aloud.':
+        'Обводь великі й малі літери, рукописні літери, цифри від 0 до 10 і 12 фігур пальцем або Apple Pencil — англійською, івритом, українською чи українською латинкою. Сяйлива зірочка підказує, куди далі, стрілка — в який бік, а кожна готова літера оживає й промовляється вголос.',
     'Little and Big mode': 'Малий і Великий режими',
     'Grows with your child': 'Росте разом із дитиною',
-    'Little mode is wide and forgiving for the youngest. Big mode is tighter, adds lowercase letters and a bigger maze.':
-        'Малий режим широкий і поблажливий для наймолодших. Великий — точніший, додає малі літери та більший лабіринт.',
+    'Little mode is wide and forgiving for the youngest. Big mode is tighter, with a bigger maze and digits instead of dots in color by number.':
+        'Малий режим широкий і поблажливий для наймолодших. Великий — точніший, із більшим лабіринтом і цифрами замість крапок у розмальовках за номерами.',
     'Coloring': 'Розмальовки',
     'Crayons that feel real': 'Олівці, як справжні',
     'Tap a shape and it fills without leaking through the outlines. Or draw with Apple Pencil or a finger: crayon with paper grain, pressure and tilt shading, marker, glitter and eraser in three sizes. A resting palm never erases the drawing.':
         'Торкнися фігури — і вона заллється кольором, не виходячи за контури. Або малюй Apple Pencil чи пальцем: олівець із текстурою паперу, що реагує на натиск і нахил, маркер, блискітки та гумка трьох розмірів. Долоня, що лежить на екрані, ніколи не стирає малюнок.',
     'Pages': 'Сторінки',
-    '100+ pages to color': 'Понад 100 сторінок для розмальовування',
-    'Dinosaurs, castles, princesses and cars, Hanukkah and New Year, every letter A to Z and the digits 0 to 9.':
-        'Динозаври, замки, принцеси й машинки, Ханука й Новий рік, кожна літера від A до Z і цифри від 0 до 9.',
+    '260+ pages to color': 'Понад 260 сторінок для розмальовування',
+    'At least 20 pages in every category: dinosaurs, castles, princesses, cars, Christmas, Hanukkah, New Year, Rescue Pups, Toy Box Friends and Little Bots, every letter A to Z and the numbers 0 to 18. Pages for ages 2-3 have one big picture and thick lines; pages for ages 4-5 have more detail.':
+        'Щонайменше 20 сторінок у кожній категорії: динозаври, замки, принцеси, машинки, Різдво, Ханука, Новий рік, цуценята-рятівники, друзі з коробки іграшок і маленькі роботи, кожна літера від A до Z і числа від 0 до 18. Сторінки для 2–3 років мають один великий малюнок і товсті лінії, а для 4–5 років — більше деталей.',
     'Play and learn': 'Граємо й навчаємося',
     'Shapes, mazes and cards': 'Фігури, лабіринти й картки',
     'Drag shapes onto 50 animals or match numbers to dots, help Dini through a maze to collect puzzle pieces, and flip ABC and 123 cards with pictures and spoken words.':
@@ -194,8 +198,8 @@ Object.assign(window.I18N_UK, {
         'Без реклами, вбудованих покупок, акаунтів, аналітики та сторонніх SDK. Застосунок повністю працює офлайн і не має жодних посилань в інтернет.',
     'Grown-ups': 'Для дорослих',
     'Grown-up gate and play time': 'Батьківський захист і час гри',
-    'Settings and deleting are locked behind a multiplication question written in words. Set play time per session or per day; when it is up, art is saved and Dini suggests a break.':
-        'Налаштування й видалення захищені запитанням на множення, записаним словами. Задайте час гри на сеанс або на день: коли він мине, малюнки збережуться, а Діні запропонує перерву.',
+    'Changing play time, deleting and making pages from photos are locked behind a multiplication question written in words. Set play time per session or per day; when it is up, art is saved and Dini suggests a break.':
+        'Зміна часу гри, видалення та створення розмальовок із фото захищені запитанням на множення, записаним словами. Задайте час гри на сеанс або на день: коли він мине, малюнки збережуться, а Діні запропонує перерву.',
     'Questions or feedback?': 'Запитання чи відгуки?',
     'Write to': 'Пишіть на',
     '. I usually reply within a few days.': '. Зазвичай відповідаю протягом кількох днів.',
@@ -319,8 +323,6 @@ Object.assign(window.I18N_UK, {
 Object.assign(window.I18N_UK, {
     /* ---- Torqline ---- */
     'Car Diagnostics App': 'Діагностика авто',
-    'Read fault codes and live engine data with a vLinker OBD-II adapter. Read-only first, private by design.':
-        'Читайте коди помилок і живі дані двигуна через адаптер vLinker OBD-II. Спершу лише читання, приватність за задумом.',
     'Torqline icon': 'Іконка Torqline',
     'Torqline | Anton Honcharov': 'Torqline | Антон Гончаров',
     'Torqline, a read-only-first OBD-II car diagnostics app for iPhone with a Vgate vLinker adapter, by Anton Honcharov.':
@@ -329,7 +331,6 @@ Object.assign(window.I18N_UK, {
     'Torqline: know what your car is telling you.': 'Torqline: розумійте, що каже ваше авто.',
     'Read fault codes, watch live engine data and check your battery with a Vgate vLinker OBD-II adapter. Read-only by default, no accounts, no cloud.':
         'Читайте коди помилок, стежте за живими даними двигуна й перевіряйте акумулятор з адаптером Vgate vLinker OBD-II. Типово лише читання, без акаунтів і без хмари.',
-    'Torqline app icon: a dark gauge with a yellow-to-red arc': 'Іконка Torqline: темний прилад зі шкалою від жовтого до червоного',
     'Diagnostics': 'Діагностика',
     'Fault codes in plain words': 'Коди помилок простими словами',
     'Stored, pending and permanent engine codes, plus codes from other modules such as ABS, transmission and body. Each code gets a card with a verdict, a plain explanation, self-checks and freeze-frame data.':
@@ -347,8 +348,6 @@ Object.assign(window.I18N_UK, {
     'The app starts read-only and blocks every command it doesn\'t know. The only write is Clear Codes, and only when the car is stopped, the engine is off and the battery is above 12 V, after you confirm.':
         'Застосунок запускається в режимі лише читання й блокує кожну незнайому команду. Єдиний запис — очищення кодів, і лише коли авто стоїть, двигун вимкнено, а напруга акумулятора вища за 12 В, після вашого підтвердження.',
     'Stays on your iPhone': 'Залишається на вашому iPhone',
-    'No accounts, ads, analytics or cloud. The app talks only to your adapter. History and logs stay on the device and leave it only when you share a file.':
-        'Без акаунтів, реклами, аналітики й хмари. Застосунок спілкується лише з вашим адаптером. Історія й журнали лишаються на пристрої і залишають його, тільки коли ви ділитеся файлом.',
     'Adapter': 'Адаптер',
     'Made for vLinker': 'Створено для vLinker',
     'Built and tested with a Vgate vLinker adapter over Bluetooth LE or WiFi, on a 2024 Fiat 500X 1.4 MultiAir. Other ELM327-compatible adapters and cars may work for standard OBD-II data. No adapter yet? Try the demo inside the app.':
@@ -356,5 +355,63 @@ Object.assign(window.I18N_UK, {
     '. I usually reply within a few days. The user guide is also inside the app under Service, User Guide.':
         '. Зазвичай відповідаю протягом кількох днів. Посібник користувача є й у самому застосунку: «Обслуговування» → «Посібник користувача».',
     'Fiat is a trademark of its owner. Torqline is an independent app and is not affiliated with or endorsed by Fiat, Stellantis or Vgate.':
-        'Fiat — торговельна марка її власника. Torqline — незалежний застосунок, не пов’язаний із Fiat, Stellantis чи Vgate і не схвалений ними.'
+        'Fiat — торговельна марка її власника. Torqline — незалежний застосунок, не пов’язаний із Fiat, Stellantis чи Vgate і не схвалений ними.',
+    'Coming in 1.1.1':
+        'Скоро в 1.1.1',
+    'A new look with black dials':
+        'Новий вигляд із чорними циферблатами',
+    'Values sit on black dials behind glass on every tab. Prefer the earlier look? Choose Standard in Service, Settings, Theme.':
+        'Показники — на чорних циферблатах під склом на кожній вкладці. Більше подобається попередній вигляд? Оберіть Standard у Service → Settings → Theme.',
+    'Car Status widget':
+        'Віджет Car Status',
+    'See your car\'s health, the number of codes and the battery voltage from your last Full Scan on the Home Screen or Lock Screen.':
+        'Стан авто, кількість кодів і напруга акумулятора з останнього Full Scan — на початковому або замкненому екрані.',
+    'Your own dashboard':
+        'Ваша власна панель',
+    'Choose, reorder and resize the tiles on the Live tab, or start from the Everyday, Sport or Economy layout. Add estimated fuel consumption and correct it with a real fill-up.':
+        'Обирайте плитки на вкладці Live, змінюйте їхній порядок і розмір або почніть із готового набору Everyday, Sport чи Economy. Додайте приблизну витрату пального й уточніть її за реальною заправкою.',
+    'Speed test':
+        'Вимірювання розгону',
+    'Time 0–50, 0–100 and 80–120 km/h with split times, a speed chart and saved runs. Times are approximate. Use a closed road only.':
+        'Вимірюйте розгін 0–50, 0–100 і 80–120 км/год із проміжними часами, графіком швидкості та збереженими заїздами. Час приблизний. Лише на закритій дорозі.',
+    'My Car and Parts':
+        'My Car і Parts',
+    'Save your VIN and part numbers on your iPhone. Look a part up on Google, Exist.ua or eBay and note whether it fits. Your VIN is never put in a link.':
+        'Зберігайте VIN і номери запчастин на своєму iPhone. Шукайте запчастину в Google, на Exist.ua або eBay і позначайте, чи вона підходить. VIN ніколи не потрапляє в посилання.',
+    'Clearer reports and messages':
+        'Зрозуміліші звіти й повідомлення',
+    'The PDF report always matches the latest scan, battery test results are easier to read, and the app says in plain words when a car module or the adapter doesn\'t answer.':
+        'PDF-звіт завжди відповідає останньому скануванню, результати тесту акумулятора легше читати, а якщо модуль авто чи адаптер не відповідає, застосунок пояснює це простими словами.',
+    'Diagnostics tab: engine codes P0133 and P0300 with a verdict for each':
+        'Вкладка Diagnostics: коди двигуна P0133 і P0300 з висновком для кожного',
+    'Fault codes':
+        'Коди помилок',
+    'Card for code P0133: Can drive, a plain explanation and dials with values from the moment it happened':
+        'Картка коду P0133: висновок Can drive, просте пояснення й циферблати зі значеннями на момент появи',
+    'Code explained':
+        'Пояснення коду',
+    'Live tab with a large speed dial and smaller dials for fuel consumption and temperature':
+        'Вкладка Live з великим циферблатом швидкості й меншими для витрати пального та температури',
+    'Live dashboard':
+        'Панель наживо',
+    'Speed test result: 0–100 km/h in 9.8 seconds with split times':
+        'Результат вимірювання: 0–100 км/год за 9,8 секунди з проміжними часами',
+    'Service tab with battery test, maintenance log, My Car, Parts and reports':
+        'Вкладка Service: тест акумулятора, журнал обслуговування, My Car, Parts і звіти',
+    'Service tools':
+        'Сервісні інструменти',
+    'Every value at a glance.':
+        'Кожен показник з одного погляду.',
+    'Pictures show version 1.1.1 with sample data from the built-in demo.':
+        'На зображеннях — версія 1.1.1 зі зразковими даними з вбудованого демо.',
+    'Download Torqline on the App Store':
+        'Завантажити Torqline в App Store',
+    'The picture shows version 1.1.1, which is coming soon to the App Store.':
+        'На зображенні — версія 1.1.1, яка незабаром з’явиться в App Store.',
+    'Torqline on iPhone: a round car health dial with 3 fault codes, green and orange segments for each system':
+        'Torqline на iPhone: круглий циферблат стану авто з 3 кодами помилок і зеленими та помаранчевими сегментами для кожної системи',
+    'No accounts, ads, analytics or cloud. The app itself talks only to your adapter. Web links open only when you tap them and never contain your VIN. History and logs stay on the device and leave it only when you share a file.':
+        'Без акаунтів, реклами, аналітики й хмари. Сам застосунок спілкується лише з вашим адаптером. Вебпосилання відкриваються, тільки коли ви їх торкаєтеся, і ніколи не містять VIN. Історія й журнали лишаються на пристрої і залишають його, тільки коли ви ділитеся файлом.',
+    'Read fault codes, watch live engine data and test your battery with a vLinker OBD-II adapter. Read-only first, private by design.':
+        'Читайте коди помилок, стежте за живими даними двигуна й перевіряйте акумулятор через адаптер vLinker OBD-II. Спершу лише читання, приватність за задумом.'
 });
