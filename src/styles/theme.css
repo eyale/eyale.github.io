@@ -2091,3 +2091,14 @@ body.apple-page {
 .apple-nav {
   view-transition-name: site-nav;
 }
+
+/* Arriving through a transition: the elements being morphed into must be visible at once */
+.from-page .hero-section .apple-device-frame {
+  animation: none;
+}
+
+/* :where keeps this below the card hover lift */
+:where(.from-page .apple-app-card).reveal {
+  opacity: 1;
+  transform: none;
+}

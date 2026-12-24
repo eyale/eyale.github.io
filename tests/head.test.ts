@@ -11,18 +11,23 @@ function visit(address: string, lang: string, stored: Record<string, string> = {
   if (localized) attrs['data-localized'] = '';
   let redirect: string | null = null;
   let cleaned: string | null = null;
+  const classes: string[] = [];
+  const listeners: Record<string, (event: { viewTransition: object | null }) => void> = {};
   vm.runInNewContext(source, {
     URL,
+    addEventListener: (type: string, listener: (event: { viewTransition: object | null }) => void) => { listeners[type] = listener; },
     history: { state: null, replaceState: (_state: unknown, _title: string, to: string) => { cleaned = to; } },
     document: { documentElement: {
       getAttribute: (k: string) => attrs[k] ?? null,
       hasAttribute: (k: string) => k in attrs,
       setAttribute: (k: string, v: string) => { attrs[k] = v; },
+      classList: { add: (name: string) => { classes.push(name); } },
     } },
     localStorage: { getItem: (k: string) => store[k] ?? null, setItem: (k: string, v: string) => { store[k] = v; } },
     location: { href: `https://site.test${address}`, replace: (to: string) => { redirect = to; } },
   });
-  return { redirect, cleaned, store, attrs };
+  const reveal = (viewTransition: object | null) => { listeners.pagereveal?.({ viewTransition }); return classes; };
+  return { redirect, cleaned, store, attrs, reveal };
 }
 
 test('old ?lang= links go to the localized page', () => {
@@ -57,4 +62,10 @@ test('?lang= on the right page is stored and removed from the address', () => {
 test('restores the theme', () => {
   assert.equal(visit('/', 'en', { theme: 'dark' }).attrs['data-theme'], 'dark');
   assert.equal(visit('/', 'en', { theme: 'x' }).attrs['data-theme'], undefined);
+});
+
+test('marks a page reached through a view transition', () => {
+  assert.deepEqual(visit('/', 'en').reveal({}), ['from-page']);
+  assert.deepEqual(visit('/', 'en').reveal(null), []);
+  assert.deepEqual(visit('/pages/privacy-policy.html', 'en', {}, false).reveal({}), ['from-page']);
 });

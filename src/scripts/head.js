@@ -1,6 +1,12 @@
 // Inlined in <head>, runs before first paint. Plain ES5 so it can never fail to parse.
 (function () {
   var root = document.documentElement;
+
+  // Registered here because pagereveal fires before first paint: a page reached through a view
+  // transition must not replay the entrance animation of the morph targets.
+  addEventListener('pagereveal', function (event) {
+    if (event.viewTransition) root.classList.add('from-page');
+  });
   var prefixes = { en: '', uk: '/uk', 'uk-Latn': '/uk-latn' };
   var asks = { en: 'en', uk: 'uk', ua: 'uk', ukr: 'uk', 'uk-latn': 'uk-Latn', lat: 'uk-Latn', latn: 'uk-Latn' };
 
