@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import vm from 'node:vm';
+
+const source = readFileSync(new URL('../src/scripts/head.js', import.meta.url), 'utf8');
+
+function visit(address: string, lang: string, stored: Record<string, string> = {}, localized = true) {
+  const store = { ...stored };
+  const attrs: Record<string, string> = { lang };
+  if (localized) attrs['data-localized'] = '';
+  let redirect: string | null = null;
+  vm.runInNewContext(source, {
+    URL,
+    document: { documentElement: {
+      getAttribute: (k: string) => attrs[k] ?? null,
+      hasAttribute: (k: string) => k in attrs,
+      setAttribute: (k: string, v: string) => { attrs[k] = v; },
+    } },
+    localStorage: { getItem: (k: string) => store[k] ?? null, setItem: (k: string, v: string) => { store[k] = v; } },
+    location: { href: `https://site.test${address}`, replace: (to: string) => { redirect = to; } },
+  });
+  return { redirect, store, attrs };
+}
+
+test('old ?lang= links go to the localized page', () => {
+  assert.equal(visit('/pages/coords.html?lang=uk', 'en').redirect, '/uk/pages/coords.html');
+  assert.equal(visit('/?lang=uk-latn#apps', 'en').redirect, '/uk-latn/#apps');
+  assert.equal(visit('/uk-latn/pages/coords.html?lang=en', 'uk-Latn').redirect, '/pages/coords.html');
+});
+
+test('a stored language is applied on English pages', () => {
+  assert.equal(visit('/pages/zmanim.html', 'en', { lang: 'uk' }).redirect, '/uk/pages/zmanim.html');
+});
+
+test('no redirect when already right, unknown or not localized', () => {
+  assert.equal(visit('/', 'en').redirect, null);
+  assert.equal(visit('/', 'en', { lang: 'xx' }).redirect, null);
+  assert.equal(visit('/uk/', 'uk', { lang: 'en' }).redirect, null);
+  assert.equal(visit('/uk/?lang=uk', 'uk').redirect, null);
+  assert.equal(visit('/pages/privacy-policy.html', 'en', { lang: 'uk' }, false).redirect, null);
+});
+
+test('restores the theme', () => {
+  assert.equal(visit('/', 'en', { theme: 'dark' }).attrs['data-theme'], 'dark');
+  assert.equal(visit('/', 'en', { theme: 'x' }).attrs['data-theme'], undefined);
+});

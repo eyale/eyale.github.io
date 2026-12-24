@@ -1,0 +1,23 @@
+// Inlined in <head>, runs before first paint. Plain ES5 so it can never fail to parse.
+(function () {
+  var root = document.documentElement;
+  var prefixes = { en: '', uk: '/uk', 'uk-Latn': '/uk-latn' };
+  var asks = { en: 'en', uk: 'uk', ua: 'uk', ukr: 'uk', 'uk-latn': 'uk-Latn', lat: 'uk-Latn', latn: 'uk-Latn' };
+
+  function read(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+  function save(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
+
+  var theme = read('theme');
+  if (theme === 'light' || theme === 'dark') root.setAttribute('data-theme', theme);
+
+  if (!root.hasAttribute('data-localized')) return;
+  var here = root.getAttribute('lang');
+  var url = new URL(location.href);
+  var asked = asks[(url.searchParams.get('lang') || '').toLowerCase()];
+  var want = asked || (here === 'en' ? read('lang') : here);
+  if (!Object.prototype.hasOwnProperty.call(prefixes, want)) want = 'en';
+  save('lang', want);
+  if (want === here) return;
+  url.searchParams.delete('lang');
+  location.replace(prefixes[want] + url.pathname.replace(/^\/uk(-latn)?(?=\/)/, '') + url.search + url.hash);
+})();

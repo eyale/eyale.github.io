@@ -1,0 +1,103 @@
+{
+  "title": "Zmanim | Anton Honcharov",
+  "description": "Zmanim by Anton Honcharov: a Jewish calendar companion with candle-lighting times, every zman of the day, holidays and daily Torah and Tehillim, in a look that follows the sky.",
+  "hero": {
+    "eyebrow": "Zmanim 4.8",
+    "headline": "A Jewish calendar companion that follows the sky.",
+    "subheadline": "Holidays, candle-lighting times, zmanim and daily Torah reading in one place, built around your location. Zmanim makes essential Jewish calendar information easy to read and use every day.",
+    "links": [
+      {
+        "kind": "primary",
+        "href": "/pages/privacy-policy.html",
+        "label": "Privacy Policy"
+      },
+      {
+        "kind": "store",
+        "href": "https://apps.apple.com/app/zmanim/id1546879326",
+        "label": "Download Zmanim on the App Store"
+      }
+    ],
+    "image": {
+      "src": "/assets/images/zmanim48-01-home-day.jpg",
+      "alt": "Zmanim home screen: 2 Tevet 5787, Chanukah 8th day, the next zman Dawn at 05:12 and today’s reading",
+      "width": 506,
+      "height": 1100
+    },
+    "phone": true,
+    "columns": [
+      6,
+      6
+    ]
+  },
+  "sections": [
+    {
+      "cards": [
+        {
+          "eyebrow": "New in 4.8",
+          "heading": "A new look that follows the sky",
+          "copy": "The background changes with the time of day: night, dawn, sunrise, day, sunset and nightfall. Glass cards, clearer text, larger text sizes and a short sunrise animation when the app opens."
+        },
+        {
+          "eyebrow": "Zmanim",
+          "heading": "Every zman of the day",
+          "copy": "The next zman on Home with a live countdown, and a full day of zmanim by GRA, MGA or Baal HaTanya. An Omer counter appears during the Omer season."
+        },
+        {
+          "eyebrow": "Calendar",
+          "heading": "Shabbat, holidays and fasts",
+          "copy": "Candle-lighting and Havdalah times, fast times and holiday details for your location, with optional notifications for the categories you choose."
+        },
+        {
+          "eyebrow": "Daily reading",
+          "heading": "Torah and Tehillim in Hebrew",
+          "copy": "The aliyah of the day, the full weekly parasha, the haftarah and daily Tehillim on a 30-day cycle, with nikud and cantillation marks, adjustable size and offline Chumash and Tehillim."
+        },
+        {
+          "eyebrow": "Widget",
+          "heading": "Zmanim on your Home Screen",
+          "copy": "A widget that follows the sky, with a live countdown to the next zman and the day’s Tehillim."
+        },
+        {
+          "eyebrow": "Settings",
+          "heading": "Your customs",
+          "copy": "Choose the zmanim opinion, candle-lighting minutes and the havdalah rule. Hebrew text: Miqra according to the Masorah (MAM) via Sefaria; calendar data: Hebcal."
+        }
+      ]
+    },
+    {
+      "eyebrow": "Screenshots",
+      "heading": "From dawn to nightfall.",
+      "copy": "The same day in the app, from a full list of zmanim to the Torah reader and the sky-colored themes.",
+      "shots": [
+        {
+          "src": "/assets/images/zmanim48-02-zmanim-day.jpg",
+          "alt": "A full day of zmanim in Jerusalem by the GRA opinion, from dawn to nightfall",
+          "width": 506,
+          "height": 1100,
+          "caption": "Zmanim"
+        },
+        {
+          "src": "/assets/images/zmanim48-04-reader-day.jpg",
+          "alt": "The Torah reader with Hebrew text, nikud and cantillation marks",
+          "width": 506,
+          "height": 1100,
+          "caption": "Daily reading"
+        },
+        {
+          "src": "/assets/images/zmanim48-07-home-sunset.jpg",
+          "alt": "Home screen in sunset colors",
+          "width": 506,
+          "height": 1100,
+          "caption": "Sunset"
+        },
+        {
+          "src": "/assets/images/zmanim48-06-home-night-dark.jpg",
+          "alt": "Home screen at night in the dark theme",
+          "width": 506,
+          "height": 1100,
+          "caption": "Night"
+        }
+      ]
+    }
+  ]
+}
