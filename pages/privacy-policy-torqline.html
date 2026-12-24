@@ -50,7 +50,9 @@
           <a class="btn btn-primary" href="./torqline.html">Back to app</a>
         </div>
 
-        <p>Effective date: December 4, 2026.</p>
+        <p>Effective date: December 24, 2026.</p>
+
+        <p>This policy covers version 1.1.1 and earlier versions. Speed tests, My Car, Parts and the Car Status widget are part of version 1.1.1.</p>
 
         <p>This policy explains what information Torqline (the “App”) handles. In short: <strong>we do not collect any personal information.</strong> The App has no accounts, no advertising, no analytics, no tracking and no third-party SDKs. It talks only to your OBD-II adapter. Everything it keeps stays on your iPhone.</p>
 
@@ -63,21 +65,32 @@
         <p>The App asks for Bluetooth access to connect to your Vgate vLinker (or compatible ELM327) adapter, and for local network access to connect to a WiFi adapter. These connections are used only to send diagnostic requests to your car and read the answers. The App does not use Bluetooth or the local network to find or track other devices, and it does not use your location.</p>
 
         <h3>Information stored on your device</h3>
-        <p>To work, the App keeps this information only on your iPhone, protected by iOS data protection while the phone is locked:</p>
+        <p>To work, the App keeps this information only on your iPhone:</p>
         <ul>
-          <li>Scan history: fault codes, readiness status and module results from your scans.</li>
+          <li>Scan history: fault codes, readiness status, battery voltage and module results from your scans, with the Vehicle Identification Number (VIN) the car reported.</li>
           <li>Your maintenance log entries.</li>
-          <li>The last adapter you connected and your settings, such as appearance.</li>
+          <li>Speed tests: your saved runs with their times and speeds.</li>
+          <li>My Car: your VIN, if you save it.</li>
+          <li>Parts: the names, part numbers and notes you save, and whether each part fits.</li>
+          <li>The last adapter you connected and your settings, such as theme, dashboard layout and fuel consumption correction.</li>
+          <li>Car Status widget: health, number of fault codes, battery voltage and date of your last Full Scan. The widget has no access to your VIN or the codes themselves.</li>
           <li>Diagnostic logs and session reports used for troubleshooting.</li>
         </ul>
-        <p>The App reads your car’s Vehicle Identification Number (VIN) to make sure safety checks apply to the same car. The full VIN is never written to logs: traces hide it, the Session Report shows only its last six characters, and the PDF report leaves it out.</p>
+        <p>Scan history, the maintenance log, speed tests, your saved VIN, parts and the last adapter are protected by iOS data protection while the phone is locked. The widget’s values stay readable while the phone is locked, so that the widget can show them on the Lock Screen.</p>
+        <p>The App reads your car’s VIN to make sure safety checks apply to the same car. The full VIN is never written to logs: traces hide it, the Session Report shows only its last six characters, and the PDF report leaves it out. If you tap Copy VIN in My Car, the VIN is placed on this iPhone’s clipboard only and disappears after 10 minutes.</p>
         <p>This information is not available to us. It may be included in your own iPhone backups (iCloud or computer), which Apple handles under your Apple account settings.</p>
 
         <h3>Files you share</h3>
         <p>You can export a PDF report, a trip CSV, a Session Report or a debug trace. A file leaves your iPhone only when you choose to share it with the iOS share sheet, and it goes only where you send it, for example to your workshop by email. What happens to it after that is up to you and the recipient.</p>
 
-        <h3>Reference links</h3>
-        <p>A fault code card can show reference links. A link opens in your web browser only when you tap it, and it contains only the fault code (for example P0301), never your VIN or any other data about you or your car. The website you open has its own privacy policy.</p>
+        <h3>Web links</h3>
+        <p>Fault code cards, Parts and My Car can show links to websites. A link opens in your web browser only when you tap it:</p>
+        <ul>
+          <li>A link on a fault code card contains the fault code (for example P0301).</li>
+          <li>A link in Parts contains the part number you saved.</li>
+          <li>A link in My Car opens a parts website without any of your data. If you paste your VIN there, you give it to that website yourself.</li>
+        </ul>
+        <p>Some links also contain the words “Fiat 500X” to narrow the search. They are the same for everyone and are not read from your car. The App never puts your VIN in a link. The websites you open are independent and have their own privacy policies.</p>
 
         <h3>Third-party services</h3>
         <p>The App includes no advertising networks, analytics tools, crash reporters, social media integrations or other third-party SDKs. Apple may give us anonymous crash reports and usage statistics only if you agreed to share them with app developers in your iPhone settings; this is handled by Apple under its own privacy policy.</p>
@@ -86,7 +99,7 @@
         <p>The App is a car diagnostics tool and is not directed at children. We do not knowingly collect any information from anyone, including children.</p>
 
         <h3>Your rights and deleting data</h3>
-        <p>We do not hold any of your personal data, so there is nothing for us to access, export or delete. Everything the App keeps is on your iPhone and under your control: you can delete maintenance entries and start a new session report inside the App, and deleting the App removes all of its data from the device. This applies to everyone, wherever you live, including under the EU General Data Protection Regulation (GDPR).</p>
+        <p>We do not hold any of your personal data, so there is nothing for us to access, export or delete. Everything the App keeps is on your iPhone and under your control: you can delete maintenance entries, speed tests, parts and your saved VIN and start a new session report inside the App, and deleting the App removes all of its data from the device. This applies to everyone, wherever you live, including under the EU General Data Protection Regulation (GDPR).</p>
 
         <h3>This website</h3>
         <p>The Torqline pages on this website do not set cookies and do not use analytics. The website is hosted on GitHub Pages, and GitHub may log technical information such as IP addresses for security purposes under its own privacy statement.</p>
