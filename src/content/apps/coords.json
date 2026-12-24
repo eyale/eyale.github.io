@@ -1,0 +1,141 @@
+{
+  "title": "Coords | Anton Honcharov",
+  "description": "Coords by Anton Honcharov: your exact location in decimal, DMS, UTM or MGRS, ready to copy, share or open in maps, on iPhone, iPad and Apple Watch.",
+  "hero": {
+    "eyebrow": "Coords 2.0",
+    "headline": "Your exact location, beautifully.",
+    "subheadline": "Coords shows exactly where you are, to the metre, and makes it easy to pass on. Copy, share or open it in Apple Maps, Google Maps or Waze, on iPhone, iPad and Apple Watch.",
+    "links": [
+      {
+        "kind": "primary",
+        "href": "/pages/privacy-policy-coords.html",
+        "label": "Privacy Policy"
+      },
+      {
+        "kind": "secondary",
+        "href": "https://drive.google.com/file/d/115xRJuKb5xagK2KsVaW5YE_sg000jmbr/view?usp=sharing",
+        "label": "Android"
+      },
+      {
+        "kind": "store",
+        "href": "https://apps.apple.com/app/coords/id1636310044",
+        "label": "Download Coords on the App Store"
+      }
+    ],
+    "image": {
+      "src": "/assets/images/coords-01-main-light.jpg",
+      "alt": "Coords on iPhone: latitude and longitude in large numbers, DMS below, with Open in Maps, Share and Refresh buttons",
+      "width": 506,
+      "height": 1100
+    },
+    "phone": true,
+    "columns": [
+      6,
+      6
+    ]
+  },
+  "sections": [
+    {
+      "cards": [
+        {
+          "eyebrow": "Formats",
+          "heading": "Your coordinates, your way",
+          "copy": "Latitude and longitude in decimal degrees, or switch to DMS, UTM or MGRS with a tap. Accuracy and how fresh the fix is are always visible, plus altitude and compass heading when the device provides them."
+        },
+        {
+          "eyebrow": "Sharing",
+          "heading": "Share in a second",
+          "copy": "Copy your coordinates with one tap, send them by Messages, Mail or any app, or open the spot in Apple Maps, Google Maps or Waze."
+        },
+        {
+          "eyebrow": "Apple Watch",
+          "heading": "On your wrist",
+          "copy": "Your coordinates in every format on Apple Watch. Add Coords to a watch face to see your last position at a glance."
+        },
+        {
+          "eyebrow": "Privacy",
+          "heading": "Private by design",
+          "copy": "No accounts, no ads, no tracking. Your location stays on your device unless you choose to share it."
+        },
+        {
+          "eyebrow": "Design",
+          "heading": "Calm and easy to read",
+          "copy": "A clean design with light and dark mode, smooth animations that respect Reduce Motion, and large monospaced numbers that are easy to read and read out."
+        },
+        {
+          "eyebrow": "Use cases",
+          "heading": "For when it matters",
+          "copy": "Hiking, sailing, field work, search and rescue, geocaching, or simply telling someone exactly where you are."
+        }
+      ]
+    },
+    {
+      "eyebrow": "Coming in 2.1",
+      "heading": "Widgets and live updates.",
+      "copy": "The next version of Coords puts your position on the Home Screen and, when you ask for it, on the Lock Screen.",
+      "cards": [
+        {
+          "eyebrow": "Widgets",
+          "heading": "On your Home Screen",
+          "copy": "Small, medium and large widgets show your last saved position with its accuracy and the time it was taken. The large one adds DMS, UTM and MGRS. Apple Watch widgets get sharper too, with coordinates and accuracy."
+        },
+        {
+          "eyebrow": "Live updates",
+          "heading": "Follow your position as you move",
+          "copy": "Turn on Live updates to see your coordinates on the Lock Screen, in the Dynamic Island and in the Watch app. They stop after 1 hour, or when you tap Stop. Live updates use more battery, so they stay off until you turn them on."
+        }
+      ],
+      "shots": [
+        {
+          "src": "/assets/images/coords21-01-widget-large.jpg",
+          "alt": "Large Coords widget on the iPhone Home Screen with decimal degrees, DMS, UTM and MGRS",
+          "width": 506,
+          "height": 1100,
+          "caption": "Large widget"
+        },
+        {
+          "src": "/assets/images/coords21-02-live-updates.jpg",
+          "alt": "Coords on iPhone with the Live updates switch below the coordinates, turned off to save battery",
+          "width": 506,
+          "height": 1100,
+          "caption": "Live updates switch"
+        }
+      ]
+    },
+    {
+      "eyebrow": "Screenshots",
+      "heading": "Rebuilt from the ground up.",
+      "copy": "Coords 2.0 is a new app for iPhone, iPad and Apple Watch, with a fresh design in light and dark.",
+      "shots": [
+        {
+          "src": "/assets/images/coords-02-main-dark.jpg",
+          "alt": "Coords in dark mode with the location in decimal degrees and DMS",
+          "width": 506,
+          "height": 1100,
+          "caption": "Dark mode"
+        },
+        {
+          "src": "/assets/images/coords-03-utm.jpg",
+          "alt": "The same location shown in UTM",
+          "width": 506,
+          "height": 1100,
+          "caption": "UTM"
+        },
+        {
+          "src": "/assets/images/coords-05-open-in.jpg",
+          "alt": "Open in menu with Apple Maps, Google Maps and Waze",
+          "width": 506,
+          "height": 1100,
+          "caption": "Open in Maps"
+        },
+        {
+          "src": "/assets/images/coords-watch.jpg",
+          "alt": "Coords on Apple Watch with latitude, longitude and DMS",
+          "width": 410,
+          "height": 500,
+          "caption": "Apple Watch"
+        }
+      ]
+    }
+  ]
+}

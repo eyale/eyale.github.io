@@ -1,0 +1,81 @@
+---
+import type { App, Card } from '../content/apps.ts';
+import { href, translator, type Lang } from '../i18n/index.ts';
+import Base from '../layouts/Base.astro';
+
+interface Props { lang: Lang; slug: string; app: App }
+const { lang, slug, app } = Astro.props;
+const { hero, sections } = app;
+const t = translator(lang);
+const rows = (cards: Card[]) => cards.flatMap((_, i) => (i % 2 ? [] : [cards.slice(i, i + 2)]));
+const external = (url: string) => (url.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {});
+---
+<Base lang={lang} path={`/pages/${slug}.html`} title={app.title} description={app.description} cta={{ label: 'Back Home', href: href(lang, '/') }}>
+  <main>
+    <section class="hero-section apple-product-hero">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class={`col-12 col-lg-${hero.columns[0]}`}>
+            <p class="eyebrow">{t(hero.eyebrow)}</p>
+            <h1 class="headline">{t(hero.headline)}</h1>
+            <p class="subheadline">{t(hero.subheadline)}</p>
+            <div class="cta-holder">
+              {hero.links.map((link) => link.kind === 'store' ? (
+                <a class="app-store-badge" href={link.href} {...external(link.href)} aria-label={t(link.label)}>
+                  <img src="/assets/images/app-store-badge.svg" alt={t('Download on the App Store')} width="144" height="48">
+                </a>
+              ) : (
+                <a class={`btn btn-${link.kind} mr-lg-2`} href={link.href} {...external(link.href)}>{t(link.label)}</a>
+              ))}
+            </div>
+            {hero.note && <p class="section-copy fine-print">{t(hero.note)}</p>}
+          </div>
+          <div class={`col-12 col-lg-${hero.columns[1]}`}>
+            <div class:list={['apple-device-frame', 'apple-device-frame-compact', { 'apple-device-frame-phone': hero.phone }]} style={`view-transition-name: app-${slug};${hero.frameMaxWidth ? ` max-width: ${hero.frameMaxWidth}px` : ''}`}>
+              <img class="img-fluid app-shot" src={hero.image.src} alt={t(hero.image.alt)} width={hero.image.width} height={hero.image.height}>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {sections.map((section) => (
+      <section id={section.support ? 'support' : undefined} class="apple-section">
+        <div class="container">
+          {section.eyebrow && <p class="eyebrow">{t(section.eyebrow)}</p>}
+          {section.heading && <h2 class="section-heading">{t(section.heading)}</h2>}
+          {section.copy && <p class="section-copy">{t(section.copy)}</p>}
+          {section.cards && rows(section.cards).map((row, i) => (
+            <div class:list={{ 'apple-grid-two': row.length === 2 }} style={i || section.heading ? 'margin-top: 1.5rem' : undefined}>
+              {row.map((card) => (
+                <article class="apple-info-card">
+                  <p class="eyebrow">{t(card.eyebrow)}</p>
+                  <h2 class="section-heading">{t(card.heading)}</h2>
+                  <p class="section-copy">{t(card.copy)}</p>
+                </article>
+              ))}
+            </div>
+          ))}
+          {section.shots && (
+            <div class="app-shot-gallery" style={section.shotMinWidth ? `grid-template-columns: repeat(auto-fit, minmax(${section.shotMinWidth}px, 1fr))` : undefined}>
+              {section.shots.map((shot) => (
+                <figure>
+                  <img class="app-shot" src={shot.src} alt={t(shot.alt)} width={shot.width} height={shot.height} loading="lazy">
+                  <figcaption>{t(shot.caption)}</figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
+          {section.support && (
+            <article class="apple-info-card">
+              <p class="eyebrow">{t(section.support.eyebrow)}</p>
+              <h2 class="section-heading">{t(section.support.heading)}</h2>
+              <p class="section-copy">{t(section.support.before)}{' '}<a href={`mailto:${section.support.email}`}>{section.support.email}</a>{t(section.support.after)}</p>
+              {section.support.note && <p class="section-copy fine-print">{t(section.support.note)}</p>}
+            </article>
+          )}
+        </div>
+      </section>
+    ))}
+  </main>
+</Base>
