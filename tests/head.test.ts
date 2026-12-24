@@ -10,8 +10,10 @@ function visit(address: string, lang: string, stored: Record<string, string> = {
   const attrs: Record<string, string> = { lang };
   if (localized) attrs['data-localized'] = '';
   let redirect: string | null = null;
+  let cleaned: string | null = null;
   vm.runInNewContext(source, {
     URL,
+    history: { state: null, replaceState: (_state: unknown, _title: string, to: string) => { cleaned = to; } },
     document: { documentElement: {
       getAttribute: (k: string) => attrs[k] ?? null,
       hasAttribute: (k: string) => k in attrs,
@@ -20,7 +22,7 @@ function visit(address: string, lang: string, stored: Record<string, string> = {
     localStorage: { getItem: (k: string) => store[k] ?? null, setItem: (k: string, v: string) => { store[k] = v; } },
     location: { href: `https://site.test${address}`, replace: (to: string) => { redirect = to; } },
   });
-  return { redirect, store, attrs };
+  return { redirect, cleaned, store, attrs };
 }
 
 test('old ?lang= links go to the localized page', () => {
@@ -41,6 +43,15 @@ test('no redirect when already right, unknown or not localized', () => {
   assert.equal(visit('/uk/', 'uk', { lang: 'en' }).redirect, null);
   assert.equal(visit('/uk/?lang=uk', 'uk').redirect, null);
   assert.equal(visit('/pages/privacy-policy.html', 'en', { lang: 'uk' }, false).redirect, null);
+});
+
+test('?lang= on the right page is stored and removed from the address', () => {
+  const page = visit('/?lang=en#apps', 'en', { lang: 'uk' });
+  assert.equal(page.redirect, null);
+  assert.equal(page.store.lang, 'en');
+  assert.equal(page.cleaned, '/#apps');
+  assert.equal(visit('/uk/?a=1&lang=uk#apps', 'uk').cleaned, '/uk/?a=1#apps');
+  assert.equal(visit('/?a=1', 'en').cleaned, null);
 });
 
 test('restores the theme', () => {

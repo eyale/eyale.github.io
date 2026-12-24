@@ -17,7 +17,9 @@
   var want = asked || (here === 'en' ? read('lang') : here);
   if (!Object.prototype.hasOwnProperty.call(prefixes, want)) want = 'en';
   save('lang', want);
-  if (want === here) return;
+  var given = url.searchParams.has('lang');
   url.searchParams.delete('lang');
-  location.replace(prefixes[want] + url.pathname.replace(/^\/uk(-latn)?(?=\/)/, '') + url.search + url.hash);
+  var rest = url.search + url.hash;
+  if (want !== here) location.replace(prefixes[want] + url.pathname.replace(/^\/uk(-latn)?(?=\/)/, '') + rest);
+  else if (given) history.replaceState(history.state, '', url.pathname + rest);
 })();

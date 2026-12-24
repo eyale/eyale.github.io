@@ -78,11 +78,6 @@ function store(key: string, value: string | null) {
   } catch { /* storage blocked: the choice lasts for this page */ }
 }
 
-/* ===== Language links: remember the choice before leaving ===== */
-document.querySelectorAll<HTMLElement>('.lang-switch a').forEach((link) => {
-  link.addEventListener('click', () => store('lang', link.dataset.lang!));
-});
-
 /* ===== Theme: auto (default) / light / dark ===== */
 const root = document.documentElement;
 const themeButtons = document.querySelectorAll<HTMLButtonElement>('.theme-switch button');
