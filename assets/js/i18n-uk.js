@@ -244,6 +244,24 @@ Object.assign(window.I18N_UK, {
     'Open in menu with Apple Maps, Google Maps and Waze': 'Меню «Відкрити в» з Apple Maps, Google Maps і Waze',
     'Open in Maps': 'Відкрити на карті',
     'Coords on Apple Watch with latitude, longitude and DMS': 'Coords на Apple Watch із широтою, довготою та DMS',
+    'Coming in 2.1': 'Незабаром у версії 2.1',
+    'Widgets and live updates.': 'Віджети та оновлення наживо.',
+    'The next version of Coords puts your position on the Home Screen and, when you ask for it, on the Lock Screen.':
+        'Наступна версія Coords покаже ваше місцезнаходження на початковому екрані, а за вашим бажанням — і на замкненому.',
+    'Widgets': 'Віджети',
+    'On your Home Screen': 'На початковому екрані',
+    'Small, medium and large widgets show your last saved position with its accuracy and the time it was taken. The large one adds DMS, UTM and MGRS. Apple Watch widgets get sharper too, with coordinates and accuracy.':
+        'Малий, середній і великий віджети показують останнє збережене місцезнаходження, його точність і час визначення. Великий додає DMS, UTM і MGRS. Віджети для Apple Watch теж стали докладнішими: з координатами й точністю.',
+    'Live updates': 'Оновлення наживо',
+    'Follow your position as you move': 'Стежте за координатами в русі',
+    'Turn on Live updates to see your coordinates on the Lock Screen, in the Dynamic Island and in the Watch app. They stop after 1 hour, or when you tap Stop. Live updates use more battery, so they stay off until you turn them on.':
+        'Увімкніть оновлення наживо, щоб бачити координати на замкненому екрані, у Dynamic Island і в застосунку на Apple Watch. Вони зупиняться через 1 годину або коли ви натиснете Stop. Оновлення наживо витрачають більше заряду, тому вимкнені, доки ви самі їх не ввімкнете.',
+    'Large Coords widget on the iPhone Home Screen with decimal degrees, DMS, UTM and MGRS':
+        'Великий віджет Coords на початковому екрані iPhone з десятковими градусами, DMS, UTM і MGRS',
+    'Large widget': 'Великий віджет',
+    'Coords on iPhone with the Live updates switch below the coordinates, turned off to save battery':
+        'Coords на iPhone: під координатами перемикач оновлень наживо, вимкнений для економії заряду',
+    'Live updates switch': 'Перемикач оновлень наживо',
 
     /* ---- Zmanim ---- */
     'Zmanim | Anton Honcharov': 'Zmanim | Антон Гончаров',
