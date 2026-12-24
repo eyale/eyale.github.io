@@ -1,0 +1,10 @@
+---
+import AppPage from '../../../components/AppPage.astro';
+import { apps } from '../../../content/apps.ts';
+import { localizedParams } from '../../../i18n/index.ts';
+
+export const getStaticPaths = () => localizedParams.flatMap(({ params, props }) =>
+  apps.map(({ slug, data }) => ({ params: { ...params, app: slug }, props: { ...props, slug, app: data } })));
+const { lang, slug, app } = Astro.props;
+---
+<AppPage lang={lang} slug={slug} app={app} />
