@@ -301,8 +301,6 @@ Object.assign(window.I18N_UK, {
 Object.assign(window.I18N_UK, {
     /* ---- Torqline ---- */
     'Car Diagnostics App': 'Діагностика авто',
-    'Read fault codes and live engine data with a vLinker OBD-II adapter. Read-only first, private by design.':
-        'Читайте коди помилок і живі дані двигуна через адаптер vLinker OBD-II. Спершу лише читання, приватність за задумом.',
     'Torqline icon': 'Іконка Torqline',
     'Torqline | Anton Honcharov': 'Torqline | Антон Гончаров',
     'Torqline, a read-only-first OBD-II car diagnostics app for iPhone with a Vgate vLinker adapter, by Anton Honcharov.':
@@ -311,7 +309,6 @@ Object.assign(window.I18N_UK, {
     'Torqline: know what your car is telling you.': 'Torqline: розумійте, що каже ваше авто.',
     'Read fault codes, watch live engine data and check your battery with a Vgate vLinker OBD-II adapter. Read-only by default, no accounts, no cloud.':
         'Читайте коди помилок, стежте за живими даними двигуна й перевіряйте акумулятор з адаптером Vgate vLinker OBD-II. Типово лише читання, без акаунтів і без хмари.',
-    'Torqline app icon: a dark gauge with a yellow-to-red arc': 'Іконка Torqline: темний прилад зі шкалою від жовтого до червоного',
     'Diagnostics': 'Діагностика',
     'Fault codes in plain words': 'Коди помилок простими словами',
     'Stored, pending and permanent engine codes, plus codes from other modules such as ABS, transmission and body. Each code gets a card with a verdict, a plain explanation, self-checks and freeze-frame data.':
@@ -329,8 +326,6 @@ Object.assign(window.I18N_UK, {
     'The app starts read-only and blocks every command it doesn\'t know. The only write is Clear Codes, and only when the car is stopped, the engine is off and the battery is above 12 V, after you confirm.':
         'Застосунок запускається в режимі лише читання й блокує кожну незнайому команду. Єдиний запис — очищення кодів, і лише коли авто стоїть, двигун вимкнено, а напруга акумулятора вища за 12 В, після вашого підтвердження.',
     'Stays on your iPhone': 'Залишається на вашому iPhone',
-    'No accounts, ads, analytics or cloud. The app talks only to your adapter. History and logs stay on the device and leave it only when you share a file.':
-        'Без акаунтів, реклами, аналітики й хмари. Застосунок спілкується лише з вашим адаптером. Історія й журнали лишаються на пристрої і залишають його, тільки коли ви ділитеся файлом.',
     'Adapter': 'Адаптер',
     'Made for vLinker': 'Створено для vLinker',
     'Built and tested with a Vgate vLinker adapter over Bluetooth LE or WiFi, on a 2024 Fiat 500X 1.4 MultiAir. Other ELM327-compatible adapters and cars may work for standard OBD-II data. No adapter yet? Try the demo inside the app.':
@@ -338,5 +333,63 @@ Object.assign(window.I18N_UK, {
     '. I usually reply within a few days. The user guide is also inside the app under Service, User Guide.':
         '. Зазвичай відповідаю протягом кількох днів. Посібник користувача є й у самому застосунку: «Обслуговування» → «Посібник користувача».',
     'Fiat is a trademark of its owner. Torqline is an independent app and is not affiliated with or endorsed by Fiat, Stellantis or Vgate.':
-        'Fiat — торговельна марка її власника. Torqline — незалежний застосунок, не пов’язаний із Fiat, Stellantis чи Vgate і не схвалений ними.'
+        'Fiat — торговельна марка її власника. Torqline — незалежний застосунок, не пов’язаний із Fiat, Stellantis чи Vgate і не схвалений ними.',
+    'Coming in 1.1.1':
+        'Скоро в 1.1.1',
+    'A new look with black dials':
+        'Новий вигляд із чорними циферблатами',
+    'Values sit on black dials behind glass on every tab. Prefer the earlier look? Choose Standard in Service, Settings, Theme.':
+        'Показники — на чорних циферблатах під склом на кожній вкладці. Більше подобається попередній вигляд? Оберіть Standard у Service → Settings → Theme.',
+    'Car Status widget':
+        'Віджет Car Status',
+    'See your car\'s health, the number of codes and the battery voltage from your last Full Scan on the Home Screen or Lock Screen.':
+        'Стан авто, кількість кодів і напруга акумулятора з останнього Full Scan — на початковому або замкненому екрані.',
+    'Your own dashboard':
+        'Ваша власна панель',
+    'Choose, reorder and resize the tiles on the Live tab, or start from the Everyday, Sport or Economy layout. Add estimated fuel consumption and correct it with a real fill-up.':
+        'Обирайте плитки на вкладці Live, змінюйте їхній порядок і розмір або почніть із готового набору Everyday, Sport чи Economy. Додайте приблизну витрату пального й уточніть її за реальною заправкою.',
+    'Speed test':
+        'Вимірювання розгону',
+    'Time 0–50, 0–100 and 80–120 km/h with split times, a speed chart and saved runs. Times are approximate. Use a closed road only.':
+        'Вимірюйте розгін 0–50, 0–100 і 80–120 км/год із проміжними часами, графіком швидкості та збереженими заїздами. Час приблизний. Лише на закритій дорозі.',
+    'My Car and Parts':
+        'My Car і Parts',
+    'Save your VIN and part numbers on your iPhone. Look a part up on Google, Exist.ua or eBay and note whether it fits. Your VIN is never put in a link.':
+        'Зберігайте VIN і номери запчастин на своєму iPhone. Шукайте запчастину в Google, на Exist.ua або eBay і позначайте, чи вона підходить. VIN ніколи не потрапляє в посилання.',
+    'Clearer reports and messages':
+        'Зрозуміліші звіти й повідомлення',
+    'The PDF report always matches the latest scan, battery test results are easier to read, and the app says in plain words when a car module or the adapter doesn\'t answer.':
+        'PDF-звіт завжди відповідає останньому скануванню, результати тесту акумулятора легше читати, а якщо модуль авто чи адаптер не відповідає, застосунок пояснює це простими словами.',
+    'Diagnostics tab: engine codes P0133 and P0300 with a verdict for each':
+        'Вкладка Diagnostics: коди двигуна P0133 і P0300 з висновком для кожного',
+    'Fault codes':
+        'Коди помилок',
+    'Card for code P0133: Can drive, a plain explanation and dials with values from the moment it happened':
+        'Картка коду P0133: висновок Can drive, просте пояснення й циферблати зі значеннями на момент появи',
+    'Code explained':
+        'Пояснення коду',
+    'Live tab with a large speed dial and smaller dials for fuel consumption and temperature':
+        'Вкладка Live з великим циферблатом швидкості й меншими для витрати пального та температури',
+    'Live dashboard':
+        'Панель наживо',
+    'Speed test result: 0–100 km/h in 9.8 seconds with split times':
+        'Результат вимірювання: 0–100 км/год за 9,8 секунди з проміжними часами',
+    'Service tab with battery test, maintenance log, My Car, Parts and reports':
+        'Вкладка Service: тест акумулятора, журнал обслуговування, My Car, Parts і звіти',
+    'Service tools':
+        'Сервісні інструменти',
+    'Every value at a glance.':
+        'Кожен показник з одного погляду.',
+    'Pictures show version 1.1.1 with sample data from the built-in demo.':
+        'На зображеннях — версія 1.1.1 зі зразковими даними з вбудованого демо.',
+    'Download Torqline on the App Store':
+        'Завантажити Torqline в App Store',
+    'The picture shows version 1.1.1, which is coming soon to the App Store.':
+        'На зображенні — версія 1.1.1, яка незабаром з’явиться в App Store.',
+    'Torqline on iPhone: a round car health dial with 3 fault codes, green and orange segments for each system':
+        'Torqline на iPhone: круглий циферблат стану авто з 3 кодами помилок і зеленими та помаранчевими сегментами для кожної системи',
+    'No accounts, ads, analytics or cloud. The app itself talks only to your adapter. Web links open only when you tap them and never contain your VIN. History and logs stay on the device and leave it only when you share a file.':
+        'Без акаунтів, реклами, аналітики й хмари. Сам застосунок спілкується лише з вашим адаптером. Вебпосилання відкриваються, тільки коли ви їх торкаєтеся, і ніколи не містять VIN. Історія й журнали лишаються на пристрої і залишають його, тільки коли ви ділитеся файлом.',
+    'Read fault codes, watch live engine data and test your battery with a vLinker OBD-II adapter. Read-only first, private by design.':
+        'Читайте коди помилок, стежте за живими даними двигуна й перевіряйте акумулятор через адаптер vLinker OBD-II. Спершу лише читання, приватність за задумом.'
 });
