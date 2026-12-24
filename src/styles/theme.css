@@ -678,26 +678,6 @@ a > code {
   border-radius: 0.25rem;
 }
 
-@-webkit-keyframes progress-bar-stripes {
-  from {
-    background-position: 1rem 0;
-  }
-
-  to {
-    background-position: 0 0;
-  }
-}
-
-@keyframes progress-bar-stripes {
-  from {
-    background-position: 1rem 0;
-  }
-
-  to {
-    background-position: 0 0;
-  }
-}
-
 .progress {
   display: flex;
   height: 1rem;
@@ -711,40 +691,6 @@ a > code {
 .media {
   display: flex;
   align-items: flex-start;
-}
-
-@-webkit-keyframes spinner-border {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@keyframes spinner-border {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@-webkit-keyframes spinner-grow {
-  0% {
-    transform: scale(0);
-  }
-
-  50% {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-@keyframes spinner-grow {
-  0% {
-    transform: scale(0);
-  }
-
-  50% {
-    opacity: 1;
-    transform: none;
-  }
 }
 
 .align-items-center {
@@ -2133,4 +2079,15 @@ body.apple-page {
 
 .policy ul {
   padding-left: 1.25rem;
+}
+
+/* Native page-to-page transitions; other browsers simply load the page */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+.apple-nav {
+  view-transition-name: site-nav;
 }
