@@ -33,39 +33,38 @@
       7,
       5
     ],
-    "frameMaxWidth": 340,
-    "note": "The picture shows version 1.1.1, which is coming soon to the App Store."
+    "frameMaxWidth": 340
   },
   "sections": [
     {
       "cards": [
         {
-          "eyebrow": "Coming in 1.1.1",
+          "eyebrow": "New in 1.1.1",
           "heading": "A new look with black dials",
           "copy": "Values sit on black dials behind glass on every tab. Prefer the earlier look? Choose Standard in Service, Settings, Theme."
         },
         {
-          "eyebrow": "Coming in 1.1.1",
+          "eyebrow": "New in 1.1.1",
           "heading": "Car Status widget",
           "copy": "See your car's health, the number of codes and the battery voltage from your last Full Scan on the Home Screen or Lock Screen."
         },
         {
-          "eyebrow": "Coming in 1.1.1",
+          "eyebrow": "New in 1.1.1",
           "heading": "Your own dashboard",
           "copy": "Choose, reorder and resize the tiles on the Live tab, or start from the Everyday, Sport or Economy layout. Add estimated fuel consumption and correct it with a real fill-up."
         },
         {
-          "eyebrow": "Coming in 1.1.1",
+          "eyebrow": "New in 1.1.1",
           "heading": "Speed test",
           "copy": "Time 0–50, 0–100 and 80–120 km/h with split times, a speed chart and saved runs. Times are approximate. Use a closed road only."
         },
         {
-          "eyebrow": "Coming in 1.1.1",
+          "eyebrow": "New in 1.1.1",
           "heading": "My Car and Parts",
           "copy": "Save your VIN and part numbers on your iPhone. Look a part up on Google, Exist.ua or eBay and note whether it fits. Your VIN is never put in a link."
         },
         {
-          "eyebrow": "Coming in 1.1.1",
+          "eyebrow": "New in 1.1.1",
           "heading": "Clearer reports and messages",
           "copy": "The PDF report always matches the latest scan, battery test results are easier to read, and the app says in plain words when a car module or the adapter doesn't answer."
         }
